@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: Please cite the preprint and the archived software release.
+type: software
+title: Sharp Coding-Radius Exponents, Finite-Support Hyperuniformity, and ℓ¹-Closure for Finitary Factors of i.i.d.
+authors:
+- family-names: foundanotusedname
+version: 1.0.0
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: Sharp Coding-Radius Exponents, Finite-Support Hyperuniformity, and ℓ¹-Closure for Finitary Factors of i.i.d.
+  authors:
+  - family-names: foundanotusedname
+  year: 2026
+  version: 1.0.0
+  license: CC-BY-4.0
+  notes: Preprint, version 1.0.0
+  url: https://github.com/foundanotusedname/paper1-hyperuniform-ffiid/releases/tag/v1.0.0
+repository-code: https://github.com/foundanotusedname/paper1-hyperuniform-ffiid
+url: https://github.com/foundanotusedname/paper1-hyperuniform-ffiid/releases/tag/v1.0.0

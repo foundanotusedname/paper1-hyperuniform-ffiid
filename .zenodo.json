@@ -1,0 +1,13 @@
+{
+  "title": "Sharp Coding-Radius Exponents, Finite-Support Hyperuniformity, and ℓ¹-Closure for Finitary Factors of i.i.d.",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "foundanotusedname"
+    }
+  ],
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "license": "cc-by-4.0",
+  "description": "<p>This preprint studies coding-radius lower bounds for binary hyperuniform factors of independent labels, sharp tails with finite covariance support, absolute-sum closure at fixed real density, and cyclic factors forced by second moments.</p><p><strong>AI-assisted research disclosure.</strong> Under the author's direction, large language model agents were used extensively for mathematical exploration, proof drafting, literature auditing, and generation of Lean 4 and Python verification code. Lean 4.19.0 checks the finite algebraic and combinatorial certificates identified in the verification table. Most of the proofs, including all analytic and infinite-volume arguments, remain pen-and-paper proofs. The author welcomes independent expert scrutiny and feedback.</p><p>The preprint is licensed under CC BY 4.0. The accompanying Lean 4 and Python code is released under the MIT license.</p>"
+}
