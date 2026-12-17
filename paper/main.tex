@@ -26,7 +26,7 @@
 \title{Sharp Coding-Radius Exponents, Finite-Support Hyperuniformity, and
 \texorpdfstring{{\normalsize$\ell^1$}}{l1}-Closure for Finitary Factors of i.i.d.}
 \author{foundanotusedname}
-\date{Preprint \quad v1.0.0 \quad December 2026}
+\date{Preprint revision \quad December 2026}
 \begin{document}
 \makeatletter
 \begin{center}
@@ -36,31 +36,44 @@
 \end{center}\vskip1em
 \makeatother
 \begin{abstract}
-For a stationary binary factor of independent labels on $\Z^d$, we show that vanishing
-lower variance per unit volume forces divergence of the sum of optimal local
-prediction errors weighted by $r^{d-1}$. Thus every finitary representation has
-infinite $d$th coding-radius moment. We attain the tail $O(t^{-d})$ even with
-finitely supported covariance in every $d\ge2$, at half filling in dimensions
-at least three and at every real density in the plane. The two constructions
-use signed quartets and a continuous barycentric integral, respectively.
-For every $d\ge2$ and every fixed density in $(0,1)$, a randomized flow yields
-finitary examples with finitely supported covariance and a quantitative
-$\ell^1$ approximation theorem for all summable realizable hyperuniform covariances.
-An inverse-filter inequality identifies limits for which every realization has
-a cyclic factor. At rational densities we exhibit a line segment where mixing
-realizability changes while the support and signs stay fixed.
+Every finitary coding of a hyperuniform binary factor of i.i.d.\ on
+$\Z^d$ has infinite $d$th coding-radius moment. We attain the critical
+tail $O(t^{-d})$ at every density $0<\phi<1$, with the same decay for the
+absolute covariance tail. The covariance can have finite support at
+every density in the plane and at half filling in $d\ge3$. Every
+stationary realization of the planar moments is number rigid.
+At each fixed real density in $d\ge2$, finitely supported covariances
+of hyperuniform finitary factors are dense in the summable realizable
+hyperuniform covariances in $\ell^1$. An inverse-filter inequality
+forces a cyclic factor at equality. At rational densities this equality
+gives the endpoint of a segment whose other covariances admit finitary
+realizations, with support and signs fixed near the endpoint.
+Lean 4 with Mathlib verifies the four main theorems and the box-law
+proposition.
 \end{abstract}
 \noindent\textit{Keywords.} Coding radius, hyperuniformity, covariance realizability,
 finitary factor, rigidity, integer rounding.
 
-\section{Introduction and results}
-A binary field with very small counting fluctuations must coordinate its
-values across space. How far into independent randomness must one look to
-generate a single bit? Can long reads leave \emph{exactly} zero covariance
-at every sufficiently large displacement? The distinction between a law and
-its covariance becomes essential for a third question. If a covariance can
-be approximated by those of locally generated fields, must it have a mixing
-realization?
+\section{Introduction and main results}
+
+We determine the sharp locality exponent for hyperuniform binary
+factors of i.i.d. Vanishing lower variance per site forces the
+weighted sum of optimal prediction errors to diverge for every
+representation. In dimensions $d\ge1$, multiscale rounding gives
+finitary codings with all radius moments of orders $0<p<d$ at every
+density in $(0,1)$. For coding radius bounded by $r$, the infimum
+of the limiting variance per site at fixed density is of order
+$(1+r)^{-d}$.
+
+Exact finite covariance support is compatible with the critical tail.
+We obtain it at all real densities in two dimensions and at density
+$1/2$ in higher dimensions. The planar covariance also determines
+number rigidity for any stationary binary law with those moments.
+With finitary coding at unrestricted radius, finite-support
+covariances approximate the entire summable hyperuniform class in
+$\ell^1$ at fixed density. Mixing realizability varies within that
+closure. An inverse-filter equality identifies moments that force a
+cyclic factor in every stationary realization.
 
 We use $Q_n=\{0,\ldots,n-1\}^d$, $N_A=\sum_{x\in A}X_x$, and
 $C(h)=\Cov(X_0,X_h)$ for a stationary $\{0,1\}$-valued field $X$ on $\Z^d$.
@@ -86,12 +99,12 @@ Thresholding the conditional probability at $1/2$ attains it.
 A finitary factor has an almost surely finite integer radius $R$ with
 local certificates for stopping and for the value read. Thus
 $\tau(r)\le\Pr(R>r)$. A block factor has a deterministic radius bound.
-Our constructions allow countably many independent uniforms per site,
-with separate coordinates for distinct tasks, scales and relative indices.
-Real parameters and measurable operations are allowed. We bound spatial
-range, with no assertion about computability of real thresholds or the number
-of random bits used. All factors here are mixing since one can approximate
-the preimages of events by finite input events and then separate their supports.
+Each input label may supply a countable sequence of independent
+uniforms. The radius counts the spatial range of the labels needed for
+the output. The constructions use measurable operations with real
+parameters. Approximation of the preimages of events by finite input
+events gives mixing for every factor, since sufficiently separated
+finite input sets are independent.
 
 \begin{theorem}[Prediction and coding]\label{th:predict}
 For every $d\ge1$ and every factor representation,
@@ -125,11 +138,12 @@ in the probability simplex $p_h=-8C(h)$ on representatives of opposite pairs.
 moments is number rigid.
 \end{enumerate}
 \end{theorem}
-Here number rigidity means that the number in each finite set is measurable
-from the exterior configuration up to null sets. A single example in each
-case has all positive moments below $d$ simultaneously. The first theorem
-does not imply a pointwise lower bound at each scale, and the second allows
-the covariance to be chosen.
+Number rigidity means that the count in each finite set is
+measurable from the exterior configuration up to null sets. Each
+example in Theorem~\ref{th:sharp} has every positive radius moment
+of order below $d$, by summation of its tail. Theorem~\ref{th:predict}
+gives the matching divergence at order $d$ through a weighted
+summability obstruction.
 
 Let $\HH_\phi$ consist of the covariances $C\in\ell^1(\Z^d)$ of stationary
 binary laws at density $\phi$ with $\sum_h C(h)=0$. Let $\FF_\phi$ consist
@@ -153,8 +167,9 @@ $C'\in\FF_\phi$ satisfies
 In particular the error can be $O(n^{-1/2})$ if
 $\sum_h\|h\|_1|C(h)|<\infty$.
 \end{theorem}
-The support radius may grow with accuracy. The flow construction for general
-densities in $d\ge3$ makes no critical-tail assertion.
+The approximation uses finite supports whose radii may grow as the
+error tends to zero. The flow yields exact finite support and an
+almost surely finite reading radius at every real density.
 
 For $m\ge2$ put $P_m(z)=\sum_{j=0}^{m-1}z^j$ and
 $F_m(\theta)=|P_m(e^{i\theta})|^2/m$.
@@ -183,66 +198,78 @@ It admits a mixing realization exactly for $t>0$, equivalently a finitary
 factor realization on this segment exactly for $t>0$. The support and
 sign pattern are constant on $[0,1/2]$.
 \end{theorem}
-Full rank here means that the off-diagonal support generates a rank-$d$
-subgroup. The examples generate the whole lattice. The transition concerns
-existence of realizations of second moments.
+Full rank means that the off-diagonal support generates a rank-$d$
+subgroup. In our examples it generates the whole lattice. The phase
+criterion applies to realizations of the same covariance, including
+laws with different higher moments.
+
+The prediction argument uses integer counts on finite tori.
+Multiscale pivotal rounding controls the coding and covariance tails
+through the same sequence of finite partitions. Signed quartets and
+planar barycentric balancing give exact covariance cancellation at
+large displacements. The closure argument uses a masked integer flow
+to glue corrected box laws, and the phase argument reads a cyclic
+factor from the fractional parts of an inverse filter.
 
 \subsection{Relation to previous work}
-Janson \cite{Janson} gives difference representations for degenerate sums
-of stationary $m$-dependent sequences and for block factors in one dimension.
-Galicza and Pete \cite[Theorem 1.9 and Proposition 4.3]{GP} study sparse
-reconstruction and tail triviality. The volume-order lower variance bound
-for magnetization in Theorem 1.9(2) there is a hypothesis. Here we deduce
-a restriction on the prediction error of each representation without any
-covariance decay hypothesis. Greb\'ik and Rozho\v{n} \cite[Corollary 5.13]{GR}
-bound coding moments for a grid matching problem with a specified output
-constraint. Holroyd, Pemantle, Peres and Schramm \cite[Theorem 5]{HPPS}
-obtain a closely related exponent for the Palm distance to a Poisson point's
-partner. A partner displacement and the radius of input needed to decide
-an output are distinct random variables.
 
-The pair update in Section~\ref{sec:pivotal} is the pivotal sampling step
-of Deville and Till\'e \cite{DT}, also given by Chauvet
-\cite[Algorithm 1]{Chauvet}. Its product decrease belongs to the dependent
-rounding framework of Gandhi et al.\ \cite{Gandhi}. Our use of it concerns
-simultaneous control of local termination and the total covariance at all
-large displacements. Stable matching with lattice anchors produces
-hyperuniform point sets under appropriate hypotheses \cite{KLY}.
-Klatt, Last, Lotz and Yogeshwaran \cite[Theorem 3.5 and (4.21)]{KLLY}
-study preservation under invariant transport and give an example with
-volume-weighted uniform representatives. See also \cite{LK} on moment
-cancellation under transport and \cite{KT} on fixed local volume fractions.
-Klatt, Kim and Torquato \cite[Appendix C]{KKT} obtain a compactly supported
-negative product of tents for the total correlation of a continuously
-perturbed lattice. In Section~\ref{sec:quartet} four sites carry signed
-charges whose \emph{second} moments cancel at long displacements.
+\paragraph{Locality and counting fluctuations.}
+Janson \cite{Janson} gives difference representations for degenerate
+sums of one-dimensional stationary $m$-dependent sequences and block
+factors. Galicza and Pete \cite[Theorem 1.9 and Proposition 4.3]{GP}
+study sparse reconstruction and tail triviality, with a volume-order
+lower bound on magnetization variance in Theorem 1.9(2). Our prediction
+bound assumes only that the lower variance per site vanishes.
+Greb\'ik and Rozho\v{n} \cite[Corollary 5.13]{GR} bound coding moments
+for a specified grid matching problem. Holroyd, Pemantle, Peres and
+Schramm \cite[Theorem 5]{HPPS} obtain a related exponent for the Palm
+distance from a Poisson point to its partner. Here the radius records
+the input inspected to determine one output bit.
 
-The finite-subtree remainder method has an important antecedent in
-Bj\"orklund \cite[Section 4.4, Lemma 4.4 and Proposition 4.6]{Bj}.
-We specify its role before introducing the flow in Section~\ref{sec:flow}.
-Chandgotia and Thorat \cite[Theorem 1.6]{CT} prove weak-star density results
-for finitely dependent measures on subshifts with the finite extension
-property. Spinka \cite[Theorem 1.1]{Spinka} proves finitary coding for
-invariant finitely dependent processes on transitive amenable graphs.
-Finite covariance support alone gives no such independence. Weak-star
-approximation controls each fixed displacement but leaves the total error
-at distant displacements uncontrolled. Theorem~\ref{th:closure} also fixes
-both the mean and the zero sum at each step. General low-density realizability
-and moment positivity criteria appear in Kuna, Lebowitz and Speer
-\cite{KLS07,KLS11}.
+\paragraph{Rounding and exact covariance support.}
+The pair update is the pivotal sampling rule of Deville and Till\'e
+\cite{DT} and Chauvet \cite[Algorithm 1]{Chauvet}. The decrease of the
+pair product is a feature of dependent rounding \cite{Gandhi}. We use
+this decrease to express the covariance tail as a sum of expected
+increment variances. In continuum settings, stable matching with
+lattice anchors \cite{KLY}, volume-weighted transport
+\cite[Theorem 3.5 and (4.21)]{KLLY}, and constraints on local mass
+\cite{LK,KT} yield hyperuniform configurations. A continuously
+perturbed lattice can have a compactly supported negative product of
+tents as its total correlation \cite[Appendix C]{KKT}. Our finite
+support constructions cancel the long-displacement covariance of a
+binary field on the lattice.
 
+\paragraph{Approximation at fixed density.}
+Bj\"orklund's finite-subtree remainder method
+\cite[Section 4.4, Lemma 4.4 and Proposition 4.6]{Bj} provides a
+starting point for the integer flow in Section~\ref{sec:flow}.
+Chandgotia and Thorat \cite[Theorem 1.6]{CT} give weak-star density of
+finitely dependent measures for subshifts with the finite extension
+property, and Spinka \cite[Theorem 1.1]{Spinka} proves finitary coding
+of invariant finitely dependent processes on transitive amenable
+graphs. The approximation in Theorem~\ref{th:closure} controls the
+absolute sum of covariance errors while fixing both the density and
+the zero sum. General realizability and positivity conditions for
+moment data are developed in \cite{KLS07,KLS11}.
+
+\paragraph{Recovering a phase from moments.}
 Aizenman, Goldstein and Lebowitz \cite[Theorem 2.2 and (3.1)]{AGL}
-obtain a cyclic factor from tight charge fluctuations in one dimension,
-already using fractional parts to read a phase. Spectral support and
-prediction conditions for periodicity are treated by Borichev, Sodin and
-Weiss \cite{BSW} and Lachi\`eze-Rey \cite[Theorem 7]{LR2}.
-Linear rigidity in \cite[Theorem 4]{LR1} uses reciprocal spectral density.
-Theorem~\ref{th:phase} instead integrates $s/|P_m|^2$ and forces a
-cyclic factor at equality, allowing aperiodic samples. Spectral nulls at
-rational frequencies have also been studied in communication coding.
-We make no priority claim for the use of such nulls.
+use fractional parts to recover a cyclic factor from tight
+one-dimensional charge fluctuations. Spectral support and prediction
+conditions for periodicity appear in \cite{BSW,LR2}. Reciprocal
+spectral density governs linear rigidity in \cite[Theorem 4]{LR1}.
+The inverse energy in Theorem~\ref{th:phase} weights the given density
+by $|P_m|^{-2}$. Equality yields a cyclic factor while allowing
+aperiodic sample configurations.
 
 \section{Local prediction and integer counts}\label{sec:lower}
+
+The proof of Theorem~\ref{th:predict} compares a local predictor
+with an integer count on a torus. Adjacent torus sizes supply a
+count whose mean is separated from the integers. Summable
+prediction errors would make that count almost deterministic
+under independent input replacement.
 \subsection{Adjacent volumes}
 For any positive integers $a_i$, among the volumes
 $V=\prod_i n_i$ with $n_i\in\{a_i,a_i+1\}$ at least one satisfies
@@ -263,7 +290,9 @@ taking expectations in $(D-a)(D-a-1)\ge0$ at $a=\lfloor\E D\rfloor$.
 Apply it to the volume just found to obtain the stated lower bound.
 
 \subsection{Conservation under resampling}
-Suppose $\chi_-=0$ and the weighted prediction series converges. For
+Vanishing lower variance forces a conservation law for finite
+input changes whenever the prediction error is summable with the
+weights in Theorem~\ref{th:predict}. Suppose $\chi_-=0$ and the weighted prediction series converges. For
 a finite nonempty input set $A$, resample its labels independently to get
 $X^A$. At distance $t\ge1$ from $A$ in maximum norm the two predictors
 of radius $t-1$ agree. Hence
@@ -326,30 +355,54 @@ $\E|D-D'|=o(1)$. Jensen's inequality gives
 uniformly over the adjacent volumes. This contradicts the mixed difference
 bound. Tail summation for $R^d$ proves the moment claim.
 
+\subsection{A matching upper bound for block factors}\label{sec:block-upper}
+
+Let $r\ge2$ and $\ell=\lfloor r/2\rfloor$. Give each site an independent
+continuous mark and an independent uniform variable. At scale $\ell$,
+each $x$ selects the minimum-mark anchor in $x-Q_\ell$. The sites
+choosing anchor $z$ form its cell in $z+Q_\ell$. If $z$ is used,
+then $z$ minimizes the marks in some translate of $Q_\ell$ that
+contains it. Choosing the longer side from $z$ in each coordinate
+shows that this translate contains a reflected copy of
+$Q_{\lceil\ell/2\rceil}$ with corner $z$. A union bound over the
+$2^d$ choices of reflection gives
+\[
+ \Pr(z\text{ is used})\le 2^d\lceil\ell/2\rceil^{-d}\le 4^d\ell^{-d}.
+\]
+
+Order the sites in each cell by their displacements from its anchor.
+At rank $j$, starting at zero, use the bit
+\[
+ \lfloor (j+1)\phi+U_z\rfloor-\lfloor j\phi+U_z\rfloor ,
+\]
+where $U_z$ is the uniform variable at the anchor. Every bit has
+conditional mean $\phi$ given the marks. In a cell of size $m$ the
+increments telescope to $\lfloor m\phi+U_z\rfloor$, whose conditional
+variance is at most $1/4$. Distinct cells use independent uniforms
+given the marks. A site can recover its anchor and check all possible
+members of the cell within distance $2\ell$, so the rule has radius
+at most $r$.
+
+Apply the same rule on a torus with side lengths greater than
+$8\ell$. The local comparisons used to decide whether an anchor is
+used have the same law as on the lattice. The conditional mean of
+the total count is $\phi$ times the torus volume, and its expected
+conditional variance is bounded by the expected number of used anchors
+divided by four. The torus variance identity from the beginning of this
+section therefore gives $\chi\le 4^d/(4\ell^d)$. Independent Bernoulli
+bits cover radii below two. Together with the integer-variance bound,
+this proves the fixed-density order in Theorem~\ref{th:predict}.
+
 \section{Pivotal rounding at increasing scales}\label{sec:pivotal}
-At scale $\ell$, each $x$ chooses the smallest independently marked site
-in $x-Q_\ell$, with continuous marks. Sites choosing the same anchor $z$
-form a cell in $z+Q_\ell$. If $z$ is chosen, it minimizes the mark in
-some cube of side $\ell$ containing it. Taking the longer side in each
-coordinate shows that it minimizes the mark in a cube of side
-$\lceil\ell/2\rceil$ with corner $z$. The union bound over $2^d$ signs
-bounds the density of used anchors by $4^d\ell^{-d}$. This also bounds
-the density of any set with at most one marked point per cell. Send a
-unit from each such point to its anchor and sum expectations over
-displacements. We use this equality of mean sent and received mass for
-stationary nonnegative transports below.
 
-For the block-factor upper bound independently round $\phi$ times each
-cell size to adjacent integers preserving expectation, then choose that
-many sites uniformly. The conditional mean of every bit given the partition
-is $\phi$. Recovering its entire cell costs radius $2\ell$. Complete cells
-in $Q_n$ have conditional count variance at most $1/4$ each, with expected
-number at most $(n+2\ell)^d4^d\ell^{-d}$. The $O_\ell(n^{d-1})$ boundary
-cells each contribute at most $\ell^{2d}$ by conditional independence.
-Take $\ell=\lfloor r/2\rfloor$ for $r\ge2$ and use independent bits for
-smaller radii. This completes Theorem~\ref{th:predict}.
+The same anchor partitions let us trade reading range for the density
+of unresolved bits. Any selection with at most one marked site per cell
+has density at most $4^d\ell^{-d}$. To see this, send one unit from each
+selected site to its anchor and sum expected mass over displacements.
+We use this equality of mean sent and received mass for stationary
+nonnegative transports below.
 
-Start instead with value $\phi$ everywhere. At stage $k\ge1$ use a fresh
+Start the rounding with value $\phi$ at every site. At stage $k\ge1$ use a fresh
 partition at $\ell=2^k$. In each cell repeatedly take the lexicographically
 first two fractional entries $x,y$. Set $a=\min(1-x,y)$ and
 $b=\min(x,1-y)$. Choose $(x+a,y-a)$ with probability $b/(a+b)$
@@ -371,8 +424,9 @@ updates to the pair $0,h$ at stage $k$. Then
  C(h)=-\sum_k a_k(h)\quad(h\ne0),\qquad
  \sum_k\sum_{h\ne0}a_k(h)=v.
 \]
-The second equality telescopes the variance at the origin. Nonnegativity
-permits reordering. After stage $k$ the outstanding sum equals
+The second identity sums the conditional increment variances at the
+origin. The increments contributing to $a_k(h)$ have nonnegative
+weights, so the spatial and stage sums may be interchanged. After stage $k$ the outstanding sum equals
 $\E[Y_k(1-Y_k)]\le4^d2^{-kd}/4$ for the current value $Y_k$.
 As $a_k$ is supported at distances less than $2^k$, this proves the
 covariance tail and the zero sum in Theorem~\ref{th:sharp}.
@@ -388,7 +442,8 @@ first moment gives $O(\log(2+n))$. With finite support the area term in
 $d\ge2$ has error $O(n^{d-2})$ by expansion.
 
 \section{Signed quartets in dimensions at least three}\label{sec:quartet}
-We now prove the half-density assertion. Write $e=e_1$, $e'=e_2$.
+At half filling we cancel large-displacement contributions by
+combining groups of two and four spins. Write $e=e_1$, $e'=e_2$.
 Partition sites into pairs with signs $+,-$ at $x,x+h$ and quartets
 with signs $+,+,-,-$ at $x,x+h,x+y,x+y+e$. Independently multiply each
 group by a fair sign from its first site, obtaining spins $2X-1$.
@@ -541,10 +596,13 @@ Unused reserved squares still guarantee $p'_e>0$. These independent
 increments span the simplex hyperplane, proving relative openness.
 
 \section{A planar construction for every real density}\label{sec:plane}
-The critical scaling in the plane permits a different cancellation.
-We first construct a signed displacement measure whose support is bounded
-despite an integral extending over every larger scale. We then realize
-its integrals over pairs of random cells \emph{exactly} as count covariances.
+
+The planar construction uses a signed displacement measure obtained
+by integrating over an unbounded range of scales. Its support is
+bounded by a zero-dipole identity. We realize its integrals over
+pairs of random cells as exact count covariances by balancing the
+rounding error among four cells, and estimate the reading radius of
+the resulting binary field.
 
 \subsection{A zero-dipole integral}
 Let $u_0=0$. Take $g_2(u_1,u_2,u_3)$ to be the normalized indicator
@@ -825,6 +883,12 @@ an $L^2$ limit of exterior variables, proving rigidity for every
 realization and completing Theorem~\ref{th:sharp}.
 
 \section{A masked integer flow at real density}\label{sec:flow}
+
+The flow assigns integer counts with prescribed means to finite
+cells. A random curl gives exact covariance identities across cell
+interfaces, and the finite-capacity estimate lets us turn those
+counts into binary outputs.
+
 We now work in arbitrary $d\ge2$. Bj\"orklund
 \cite[Section 4.4, Lemma 4.4 and Proposition 4.6]{Bj} already uses
 fractional parts of masses of finite descendant subtrees in a one-ended
@@ -921,10 +985,13 @@ ancestor searches at its boundary. The construction is equivariant
 and finitary even for irrational $\phi$.
 
 \section{Approximation in absolute sum}\label{sec:approx}
-Fix $C\in\HH_\phi$, $n,\eta$ as in Theorem~\ref{th:closure}. We use
-\eqref{eq:flux} on finer pieces of the preceding geometry. The purpose of
-the flow is to prescribe mutually compatible integer counts on the pieces
-without changing the mean.
+
+Fix $C\in\HH_\phi$, $n,\eta$ as in Theorem~\ref{th:closure}.
+We sample the prescribed law on full boxes and correct the
+box counts to the values assigned by \eqref{eq:flux} on a
+finer partition of the cells. Estimating the correction on each
+box gives a bound on the sum of the displacement errors
+while preserving the mean.
 
 \subsection{Full boxes and a remainder}
 Tile relative to each cell center by boxes of side $n$, retaining complete
@@ -1034,6 +1101,12 @@ of the binary product space. Its limit has the given mean and kernel.
 This proves Theorem~\ref{th:closure}.
 
 \section{Inverse filtering and an obstruction to mixing}\label{sec:filter}
+
+The inverse filter presents a centered bit as a sum of $m$ consecutive
+translates of a square-integrable variable whenever the inverse energy
+is finite. The fractional parts of those translates impose the
+variance bound and identify a cyclic phase at equality.
+
 Write $Y=X_0-\phi$ and $U G=G\circ T$. Assume $I_m<\infty$, since
 otherwise the inequalities hold trivially. In the closed linear span of
 shifts of $Y$, the map $\sum a_j z^j\mapsto\sum a_j U^jY$ from Laurent
@@ -1108,8 +1181,13 @@ makes this full-rank kernel an absolute-sum limit of members of $\FF_\phi$.
 The argument includes every irrational density.
 
 \section{Exact correction on rational boxes}\label{sec:boxes}
-For the positive side of a segment we need exact control of the entire
-displacement vector. Fix $\phi=p/q$ in lowest terms, $d\ge2$,
+
+Fixed-cardinality box laws give a finite-dimensional space in which
+covariances can be prescribed exactly. A full-support law gives a
+relative interior point. Shell corrections and finitary placement
+then realize its displacement covariance on the lattice.
+
+Fix $\phi=p/q$ in lowest terms, $d\ge2$,
 $k=N\phi\in\Z$, $2\le k\le N-2$, $N=n^d$. Put
 \[
  r_q=4\lceil\sqrt q\rceil,\qquad D_q=6r_q+2,\qquad n\ge2D_q+2q .
@@ -1274,49 +1352,33 @@ $d=2$, $\phi=1/3$, $m=2$, $n=120$. The inverse variance is $1/9$ and
 the ergodic lower bound is $5/36$, a gap of $1/36$. The only positive
 off-diagonal entries throughout $[0,1/2]$ are at $\pm e_1$.
 
-\section{Verification Scope}\label{sec:verification}
-The accompanying Lean 4.19.0 development uses the standard library.
-It checks finite identities, some after clearing denominators, and
-implications under explicit hypotheses. All four main theorems rely
-on the mathematical proofs above. In particular finite-law certificates
-do not construct a probability measure on the infinite lattice.
+\section{Formalization and reproducibility}\label{sec:verification}
 
-\begin{center}
-\small
-\renewcommand{\arraystretch}{1.22}
-\begin{tabular}{@{}p{0.19\linewidth}p{0.38\linewidth}p{0.35\linewidth}@{}}
-\hline
-Argument & Checked in Lean & Proved in the text\\
-\hline
-Finite laws & Integer masses, finite products and binary window moments
-& Independent inputs and consistency on all windows\\
-Prediction & Mixed differences, integer counts and pivotal update moments
-& Resampling, projection, localization and limits\\
-Quartets & Signed squares, polarization, conditional finite-group moments and cancellation algebra
-& Intensity estimates, spatial packing, thinning and tail control\\
-Planar integral & Barycentric balance, cutoff, representative weights and calibrated rounding algebra
-& Rotation averaging, geometry, conditional independence and coding tails\\
-Flows & Curl, count identities, finite mask sums, covariance transfer and folding bounds
-& Ancestor extinction, continuous masks, real-density construction and closure\\
-Phases and boxes & Residue costs, integer lattice bound, gap identity and finite corrections
-& Spectral inversion, invariant conditioning, affine hull and shell construction\\
-\hline
-\end{tabular}
-\end{center}
+The accompanying Lean 4.19.0 development with Mathlib4 v4.19.0
+checks Theorems~\ref{th:predict}--\ref{th:phase} and
+Proposition~\ref{prop:boxes}. The theorem statements concern
+probability laws and covariances on the full lattice, including
+the simultaneous radius and covariance bounds of the planar factor.
+The repository lists the Lean declarations and their axioms under
+\texttt{formalization/}. The audited declarations depend only on
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
 
-The Python checks use exact arithmetic for finite instances of rounding,
-signed autocorrelations, masks, box folding, residue inequalities and
-Laurent polynomial division. A discrete test at $\sqrt2-1$ checks count
-integrality and additivity by integer square roots. These tests neither
-sample the infinite laws nor bound the constants in the asymptotic
-estimates. The repository records the Lean dependencies of each theorem
-and the outputs of the finite tests.
-\par\medskip
-\noindent\begin{minipage}{\linewidth}
-\hrule\medskip
-\noindent\textbf{AI-assisted research disclosure.} Under the author's direction, large language model agents were used extensively for mathematical exploration, proof drafting, literature auditing, and generation of Lean 4 and Python verification code. Lean 4.19.0 checks the finite algebraic and combinatorial certificates identified in the verification table. Most of the proofs, including all analytic and infinite-volume arguments, remain pen-and-paper proofs. The author welcomes independent expert scrutiny and feedback.
-\par\medskip\hrule
-\end{minipage}
+The formal block-factor proof uses cumulative rounding as in
+Section~\ref{sec:block-upper}. The formal half-density construction
+uses finite nominations and isolated requests to realize the signed
+quartet intensities. Its planar construction uses a lattice hierarchy
+and joint second-moment identities for cells to prove existence,
+local termination and number rigidity. The accompanying Python checks
+evaluate finite instances of rounding, signed autocorrelations,
+box folding, masks, residue inequalities and Laurent polynomial
+division.
+
+\medskip
+\noindent\textbf{AI-assisted research disclosure.}
+Under the author's direction, large language model agents assisted
+with mathematical exploration, proof drafting, literature auditing,
+manuscript revision, and generation of Lean and Python code.
+
 \bibliographystyle{compact}
 \bibliography{refs}
 \end{document}

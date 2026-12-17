@@ -1,0 +1,3114 @@
+{
+  "lean": "4.19.0",
+  "mathlib": "v4.19.0",
+  "mathlibRevision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "baseManuscript": {
+    "tag": "v1.0.0",
+    "commit": "6b70e1a99a29c32f9e04ed11d3747a3706869834",
+    "pathInOriginalReleaseIndex": "../releases/paper1-hyperuniform-ffiid/paper/main.tex",
+    "sha256": "ef7ad9807436f487eea2def93c49a591339d5c86f06bf2baff07825ba451143f"
+  },
+  "sourceAudit": {
+    "snapshot": "selection_densityend17_0_build",
+    "command": "lake build Pilot.Full",
+    "completedAt": "2026-12-17T21:59:05+08:00",
+    "exitCode": 0,
+    "warnings": 0,
+    "fullEntryPointSha256": "10132ad05caff9e8b234b2970cf86da0b646610d1931451dfd7ac4eb481d418b",
+    "buildRecordSha256": "141557aa0babcc7c78ee29143946285e39771db1278905eda7085f809ce60a2c",
+    "releaseIndexSha256": "eac3c0140f03d317565bf88a140424f92371be2193c02f344f317d522888ad3a",
+    "auditReportSha256": "081dd5f5bd5360aa23b6671e8192bf890a3d58b38fa99403289b95272fe12ba4",
+    "kernelAuditSha256": "be0093b6d76311333dea0a3d80b25ed97ff378fb6005cc53237323ef67cc54ef",
+    "combinedProofModules": 1223,
+    "combinedRecursiveTheoremCount": 8968,
+    "combinedRecursiveAxioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "claims": {
+    "1/th:predict": {
+      "paper": "1",
+      "line": 96,
+      "kind": "theorem",
+      "text": "\\begin{theorem}[Prediction and coding]\\label{th:predict}\nFor every $d\\ge1$ and every factor representation,\n\\[\n \\chi_-=0\\quad\\Longrightarrow\\quad\n \\sum_{r\\ge1}r^{d-1}\\tau(r)=\\infty .\n\\]\nConsequently $\\E R^d=\\infty$ for every finitary coding under this hypothesis.\nFor a block factor of radius at most $r$,\n\\[\n \\chi\\ge\\frac{\\delta(1-\\delta)}{(4r+2)^d},\\qquad \\delta=2^{-d}\\alpha .\n\\]\nAt fixed $\\phi,d$ the infimum of $\\chi$ over such factors is of order\n$(1+r)^{-d}$.\n\\end{theorem}",
+      "proofs": [
+        {
+          "name": "Paper1Full.TorusCoupling.prediction_diverges",
+          "file": "Pilot/Paper1Full/TorusCoupling.lean",
+          "line": 585,
+          "printLine": 627,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "9d1bc44e21c81a02c02e95c24d9f378be25ec4851e3707d571230cf0b6e1746e"
+        },
+        {
+          "name": "Paper1Full.TorusCoupling.coding_moment",
+          "file": "Pilot/Paper1Full/TorusCoupling.lean",
+          "line": 615,
+          "printLine": 628,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "9d1bc44e21c81a02c02e95c24d9f378be25ec4851e3707d571230cf0b6e1746e"
+        },
+        {
+          "name": "Paper1Full.Resampling.block_factor_variance_limit",
+          "file": "Pilot/Paper1Full/Resampling.lean",
+          "line": 498,
+          "printLine": 541,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "1367568712814d00802f99c1d9fabf3d0fed8e55c19ed3ac473138ea142e2bd0"
+        },
+        {
+          "name": "Paper1Full.BlockUpper.matching_upper",
+          "file": "Pilot/Paper1Full/BlockUpper.lean",
+          "line": 26,
+          "printLine": 47,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "0f84491f15f3a31bf9854ba928e389258e9d95ca675a475ee00f8a8d298e2b8a"
+        },
+        {
+          "name": "Paper1Full.BlockInfimum.fixed_density",
+          "file": "Pilot/Paper1Full/BlockInfimum.lean",
+          "line": 15,
+          "printLine": 45,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "bd3e370862d2c31336ee31927fa0db0eef7da4ba7897d5a51685de78d91b848e"
+        }
+      ]
+    },
+    "1/th:sharp": {
+      "paper": "1",
+      "line": 111,
+      "kind": "theorem",
+      "text": "\\begin{theorem}[Critical tails]\\label{th:sharp}\nAt every real density and in every $d\\ge1$ there is a finitary hyperuniform\nfactor with $C(h)\\le0$ for $h\\ne0$ and\n\\[\n \\Pr(R>t)+\\sum_{\\|h\\|_\\infty>t}|C(h)|\\le c_d(1+t)^{-d}.\n\\]\nOne can require finite support and $C(e_i)<0$ for all coordinate vectors,\nretaining $\\Pr(R>t)\\le c_{d,\\phi}(1+t)^{-d}$ and nonpositive off-diagonal\ncovariances, in the following cases:\n\\begin{enumerate}\n\\item $d\\ge3$, $\\phi=1/2$. For every finite symmetric enlargement of the\noff-diagonal support there is a nonempty relatively open set of such kernels\nin the probability simplex $p_h=-8C(h)$ on representatives of opposite pairs.\n\\item $d=2$, every $\\phi\\in(0,1)$. Every stationary realization with the same\nmoments is number rigid.\n\\end{enumerate}\n\\end{theorem}",
+      "proofs": [
+        {
+          "name": "Paper1Tail.Pivotal.critical_tails",
+          "file": "Pilot/Paper1Tail/PivotalSharp.lean",
+          "line": 12,
+          "printLine": 34,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "850d7259c2c8503ce25f4e75dcc45c67be39b5e920cefb8ff88c7f3d7a467829"
+        },
+        {
+          "name": "Paper1Tail.Merge.critical_half_density",
+          "file": "Pilot/Paper1Tail/QuartetSharp.lean",
+          "line": 32,
+          "printLine": 54,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "0ad5f98a0110ffb739fadce8f8d3c4794f25a4aab0d46fcd5a9d14ca0d8a2462"
+        },
+        {
+          "name": "Paper1Tail.critical_planar",
+          "file": "Pilot/Paper1Tail/PlanarLatticeSharp.lean",
+          "line": 16,
+          "printLine": 38,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "14d57cd8fd2af545a00b3a46d2be9697513507cf5db32317d1dff943bc7e5ebf"
+        },
+        {
+          "name": "Paper1Tail.CriticalFactor.hyperuniform",
+          "file": "Pilot/Paper1Tail/PlanarReadRigidity.lean",
+          "line": 14,
+          "printLine": 39,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "10cb64a4bac9e744da9b3cc69c4e22770bbc1ed6415ba7f6cae66badc763886c"
+        },
+        {
+          "name": "Paper1Tail.CriticalFactor.simultaneous_moments",
+          "file": "Pilot/Paper1Tail/PlanarReadMoments.lean",
+          "line": 66,
+          "printLine": 80,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "91be5cd200b38b62e1a422d61084efef3d64ae4b4458bb3bfb025a11955e00f6"
+        },
+        {
+          "name": "Paper1Tail.CriticalFactor.planar_rigidity",
+          "file": "Pilot/Paper1Tail/PlanarReadRigidity.lean",
+          "line": 27,
+          "printLine": 40,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "10cb64a4bac9e744da9b3cc69c4e22770bbc1ed6415ba7f6cae66badc763886c"
+        }
+      ]
+    },
+    "1/th:closure": {
+      "paper": "1",
+      "line": 139,
+      "kind": "theorem",
+      "text": "\\begin{theorem}[Real densities and closure]\\label{th:closure}\nFor $d\\ge2$ and all real $\\phi\\in(0,1)$, $\\FF_\\phi$ contains a kernel\nnonpositive off the origin and strictly negative at each $e_i$. Moreover,\n\\[\n \\HH_\\phi=\\overline{\\FF_\\phi}^{\\,\\ell^1}.\n\\]\nWrite $\\mathcal L=\\|C\\|_1$, $N=n^d$,\n$b_n=\\sum_h(1-w_n(h))|C(h)|$, $t_n=b_n+1/(3n)$.\nFor $C\\in\\HH_\\phi$, $n\\ge8/\\alpha$ and $\\eta>0$, some\n$C'\\in\\FF_\\phi$ satisfies\n\\begin{equation}\\label{eq:closure}\n \\|C'-C\\|_1\\le 3b_n+\\frac4\\alpha\\sqrt{\\mathcal L t_n}\n +t_n+2\\sqrt{t_n/N}+\\frac1{3n}+\\eta(2v+\\mathcal L).\n\\end{equation}\nIn particular the error can be $O(n^{-1/2})$ if\n$\\sum_h\\|h\\|_1|C(h)|<\\infty$.\n\\end{theorem}",
+      "proofs": [
+        {
+          "name": "Paper1.Closure.real_density_and_closure",
+          "file": "Pilot/Paper1Closure/RealTopology.lean",
+          "line": 55,
+          "printLine": 84,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "73d090007f909fedce2a759b2b620f396c1d22dfd988cdef487a798ac78d071c"
+        }
+      ]
+    },
+    "1/th:phase": {
+      "paper": "1",
+      "line": 164,
+      "kind": "theorem",
+      "text": "\\begin{theorem}[Inverse filtering and cyclic factors]\\label{th:phase}\nIf the covariance on the $u$-line has spectral density $s$ with respect to\nnormalized Haar measure, then\n\\[\n I_m=\\int_{-\\pi}^{\\pi}\\frac{s(\\theta)}{|P_m(e^{i\\theta})|^2}\n \\frac{d\\theta}{2\\pi}\\ \\ge\\ \\frac vm,\\qquad\n I_m\\ge\\frac vm+\\frac{(m-1)\\alpha^2}{m^2}\n \\quad\\text{if $T^m$ is ergodic}.\n\\]\nEquality in the first inequality forces a uniform cyclic factor of order $m$\nin every stationary realization with these moments. Each parallel line\nconsists of constant blocks of length $m$ with a possibly line-dependent phase.\n\nFor $d\\ge2$ and every real density there are full-rank mixed-sign members\nof $\\HH_\\phi$ of finite support with this equality, hence with no mixing\nrealization. For rational $\\phi$ there is an explicit segment\n$(C_t)_{0\\le t\\le1}$ in $\\HH_\\phi$ with finite support, generating $\\Z^d$\nand having positive definite quadratic leading term at frequency zero.\nIt admits a mixing realization exactly for $t>0$, equivalently a finitary\nfactor realization on this segment exactly for $t>0$. The support and\nsign pattern are constant on $[0,1/2]$.\n\\end{theorem}",
+      "proofs": [
+        {
+          "name": "Paper1Phase.Spectral.extended_obstruction",
+          "file": "Pilot/Paper1Phase/SpectralFilterExtended.lean",
+          "line": 16,
+          "printLine": 51,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "297c40fe395f8162e5ba1845923dcddc541801aee6666c1e7a2f2c6d53e8ce96"
+        },
+        {
+          "name": "Paper1Phase.Spectral.binary_spectral_phase",
+          "file": "Pilot/Paper1Phase/SpectralFilterBinary.lean",
+          "line": 14,
+          "printLine": 41,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "fdfbda518caee2287f9e5019118ed3bbdccf44fd2f253c8666b2f8bd35fa0f26"
+        },
+        {
+          "name": "Paper1Phase.Spectral.lattice_spectral_equality",
+          "file": "Pilot/Paper1Phase/SpectralFilterLattice.lean",
+          "line": 14,
+          "printLine": 46,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "b88949a4ba1ef6c74667a5b2b331e17e0ca379ac81abcf7f6a115dc459793493"
+        },
+        {
+          "name": "Paper1.RankPhase.every_density",
+          "file": "Pilot/Paper1Phase/RankPhaseEvery.lean",
+          "line": 13,
+          "printLine": 25,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "9e9e61786e9dc5b694643643e328cd345c6c9c6504528ff8a32160b6515a7e57"
+        },
+        {
+          "name": "Paper1.RankPhase.rational_phase",
+          "file": "Pilot/Paper1Phase/RankPhaseRational.lean",
+          "line": 50,
+          "printLine": 94,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "e0f220ceddae122e309972aea9b1a654f872872510aa2ac9143ea3a86945c8b7"
+        }
+      ]
+    },
+    "1/prop:boxes": {
+      "paper": "1",
+      "line": 1130,
+      "kind": "proposition",
+      "text": "\\begin{proposition}\\label{prop:boxes}\nThe affine hull is $\\mathcal H_n^0$, and every relative interior point of\n$\\mathcal B_n$ belongs to $\\FF_\\phi$. Relative interior is equivalent to\nthe existence of a representing law positive on every $k$-subset.\n\\end{proposition}",
+      "proofs": [
+        {
+          "name": "Paper1.Boxes.prop_boxes",
+          "file": "Pilot/Paper1Boxes/Proposition.lean",
+          "line": 96,
+          "printLine": 137,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "6b807eed47d775c812b6f03f3ae55a5efadfd4c83978ad699749b87a9e1a5c65"
+        },
+        {
+          "name": "Paper1.Boxes.witness_nonempty",
+          "file": "Pilot/Paper1Boxes/Proposition.lean",
+          "line": 108,
+          "printLine": 138,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "6b807eed47d775c812b6f03f3ae55a5efadfd4c83978ad699749b87a9e1a5c65"
+        },
+        {
+          "name": "Paper1.Boxes.half_density_example",
+          "file": "Pilot/Paper1Boxes/Proposition.lean",
+          "line": 115,
+          "printLine": 134,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sha256": "6b807eed47d775c812b6f03f3ae55a5efadfd4c83978ad699749b87a9e1a5c65"
+        }
+      ]
+    }
+  },
+  "modules": {
+    "Pilot/Paper1Boxes/Affine.lean": {
+      "sha256": "322d9f974b5e7af9e505d2cbee26ef879fbc5e653c6fa235eb7e15104ceb5acb",
+      "lines": 359,
+      "axiomPrints": 20
+    },
+    "Pilot/Paper1Boxes/AncestorTree.lean": {
+      "sha256": "6a83dee7f9f79c87c88bc4c2f8715b6f80795d2d5f50df2a2db1a28eb355afa2",
+      "lines": 157,
+      "axiomPrints": 17
+    },
+    "Pilot/Paper1Boxes/ArrowExtinct.lean": {
+      "sha256": "57c6cc1a6f238000c12c407a928ba47ad943e48cfb4ebc364ae0cf639116329e",
+      "lines": 108,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Boxes/ArrowFlow.lean": {
+      "sha256": "bd553b2f826f31123b933915b55d7c5bc9face788e7d7e6613b742780a607824",
+      "lines": 129,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Boxes/ArrowLaw.lean": {
+      "sha256": "e5df68db84166ee2d260855314ead29fe985804334f730ec8f1a42ddcacbad48",
+      "lines": 125,
+      "axiomPrints": 12
+    },
+    "Pilot/Paper1Boxes/Averaging.lean": {
+      "sha256": "817c65090526fc6291eabfd639d8d06dc376d3ee2faed0838be53457a35a1521",
+      "lines": 104,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Boxes/BoxFactor.lean": {
+      "sha256": "c0a9b4a075e945c0eb97ac00abc39b59eb2f2a839a86370bb5d0ee383e7a0049",
+      "lines": 98,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Boxes/BoxImage.lean": {
+      "sha256": "2fe413136a1bb30ea9280d1890aed258d3c5ce54ec925990ecc35e5eae1d6314",
+      "lines": 119,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Boxes/CellBalance.lean": {
+      "sha256": "bb930c73027e59da1b62acbcedc22bbae881f0b0510063ca94eecba087f85ce1",
+      "lines": 86,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Boxes/CellPacking.lean": {
+      "sha256": "f9cbe0b29bd859da815d444f05e8836d155f07f635c073c226e6f790114279cd",
+      "lines": 167,
+      "axiomPrints": 15
+    },
+    "Pilot/Paper1Boxes/CellPartition.lean": {
+      "sha256": "d9bf6f612f6b53b08c38a2d26ec900468708aabe4dcaa20e9ae32c265ad40fe8",
+      "lines": 157,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Boxes/CellRead.lean": {
+      "sha256": "fec320c4febca4fb90a53575f95999b0a78def822be940195c6196f3abe085ea",
+      "lines": 114,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Boxes/CellRegroup.lean": {
+      "sha256": "dd9963c2d8d6c4239a86c821d0e1cf824f1b17df67bc7556290a2b97dd6cda0f",
+      "lines": 101,
+      "axiomPrints": 12
+    },
+    "Pilot/Paper1Boxes/CellShift.lean": {
+      "sha256": "865aa9fc7dc872b9a062747203c00dd3cb9192ea5f9ab1173e177facccf48927",
+      "lines": 106,
+      "axiomPrints": 13
+    },
+    "Pilot/Paper1Boxes/CellTransfer.lean": {
+      "sha256": "6855669610ba10f7484904565a760e0b50dfc591b19ee260726a66c875cf7ec0",
+      "lines": 112,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Boxes/CoreLabels.lean": {
+      "sha256": "4b6b67fabd930b99e64d3d0d8c4f35d9ce567cd686e69b61b3232be3a51995fc",
+      "lines": 566,
+      "axiomPrints": 50
+    },
+    "Pilot/Paper1Boxes/Correction.lean": {
+      "sha256": "8acbbd6041d1a5e0af93419d373c0b296709d30bea34935dc1b90a558bae276b",
+      "lines": 69,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Boxes/DensePartition.lean": {
+      "sha256": "c86a9f2cd6ce526c944294f9cde2173b854860b67f6d407cb3d2cc5808e1d1c2",
+      "lines": 131,
+      "axiomPrints": 15
+    },
+    "Pilot/Paper1Boxes/Displacements.lean": {
+      "sha256": "81e598089822053420a939312856f7cb5775576db535e0d95489040a3c8c99e7",
+      "lines": 201,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Boxes/ExactKernel.lean": {
+      "sha256": "ae9aef0955d2bee7757b2761d44e777c78609dc8e0e0f2dc0a6d286949b46c96",
+      "lines": 95,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Boxes/Exterior.lean": {
+      "sha256": "32d0231bcd70efd439588336dfaba82bf2c3176530881e1ea18dff045b782853",
+      "lines": 164,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Boxes/Filling.lean": {
+      "sha256": "30a65814256392acc6426c9573149097edea1e35e2ef1991366407e627ac7388",
+      "lines": 104,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Boxes/FiniteRead.lean": {
+      "sha256": "b90a2c0e6cd317b663677a03e94fb2af211883822e12e410a18dea589ef6996b",
+      "lines": 117,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Boxes/GlobalShell.lean": {
+      "sha256": "7e60889654e90b5224c2a91a24e5645b75badcb80380be54fe5b3265651f77a5",
+      "lines": 176,
+      "axiomPrints": 15
+    },
+    "Pilot/Paper1Boxes/GreedyCells.lean": {
+      "sha256": "776fcf8b7f5322901abdfa09f1a1925e429ea7095cf41ce1d5f2cdc4bbf934c0",
+      "lines": 139,
+      "axiomPrints": 15
+    },
+    "Pilot/Paper1Boxes/GreedyLaw.lean": {
+      "sha256": "85ec48e591419b436762a1348f77cc49e25bb1748a7433ba7742b4d3591f0229",
+      "lines": 128,
+      "axiomPrints": 13
+    },
+    "Pilot/Paper1Boxes/GreedyRounds.lean": {
+      "sha256": "85a5481e3c13de994ca510a275f31aa651ce5c91a4b0fbdd33831f94ab57bc55",
+      "lines": 145,
+      "axiomPrints": 14
+    },
+    "Pilot/Paper1Boxes/Hull.lean": {
+      "sha256": "ff00b35914f7feb3bfff0960c3de3250eaefd23a2fd1412de8fcc48b43d7ce16",
+      "lines": 85,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Boxes/IndependentLayers.lean": {
+      "sha256": "21f946471230576fbefc8d2ac00b0127466ba81db3076b9c053d0d1ff7f006f1",
+      "lines": 54,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Boxes/Interior.lean": {
+      "sha256": "9143ba6a1de39212c59c16755fd301582653476b7660a43058f0e2d74c6730dd",
+      "lines": 116,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Boxes/LocalShell.lean": {
+      "sha256": "eb8429fa51cbae9933e18c54647815d3ade804de7865fd4fa444cf0fd8b179ad",
+      "lines": 199,
+      "axiomPrints": 15
+    },
+    "Pilot/Paper1Boxes/MixedMoments.lean": {
+      "sha256": "aa57dfc3a0c80c85b7d5b393cc34261aed8d0de1461925cd1dff859cab2eaeb0",
+      "lines": 86,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Boxes/MixedRule.lean": {
+      "sha256": "b52a28a21688bc87416487dfa04bdc94658f0547e93defa09d5626fdf4d69742",
+      "lines": 99,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Boxes/OldGroups.lean": {
+      "sha256": "6db2987eab593e6799abf6a234239b0f0f691da5c8dd2625a89eb15080c6d690",
+      "lines": 95,
+      "axiomPrints": 12
+    },
+    "Pilot/Paper1Boxes/OutputRule.lean": {
+      "sha256": "42649bbba6b408268b9281f5271a5369b8ab54c5f6d5eee228576a1822c47a3c",
+      "lines": 47,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Boxes/PlanePartition.lean": {
+      "sha256": "75ca0814d5f0fc0fc8f26ffa58770f1d3a2ef95b3af997735321c4aedfe97d00",
+      "lines": 73,
+      "axiomPrints": 12
+    },
+    "Pilot/Paper1Boxes/Proposition.lean": {
+      "sha256": "6b807eed47d775c812b6f03f3ae55a5efadfd4c83978ad699749b87a9e1a5c65",
+      "lines": 140,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Boxes/RandomFilling.lean": {
+      "sha256": "ef5e560a46b3c8b1886f98119ca783441bdd63eb8061f6971a00ea53cc963569",
+      "lines": 85,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Boxes/Reference.lean": {
+      "sha256": "a2817be07293f58b6f0e72f3cf87dc0d494b5a7e9ab944397292c6f0b3010ca4",
+      "lines": 57,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Boxes/ReferenceMoment.lean": {
+      "sha256": "2fce8cdfab0885040f94412f243440bbef23ca05a312584175c7782b7b4b35af",
+      "lines": 53,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Boxes/Representatives.lean": {
+      "sha256": "93989551ec7c41828c438f79f58e50072e1fe940304b05424b2cf7f204830267",
+      "lines": 123,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Boxes/Rooted.lean": {
+      "sha256": "cb72a4caa8eb9be830c9d18f1e97ebc85404d10b1aabc992f6995ed68c4cb7f8",
+      "lines": 113,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Boxes/RootedPartition.lean": {
+      "sha256": "e4fe9d6329c76f03d03cc96f503ead7cb349e735b4f47f180a2f08b7aba3c4a4",
+      "lines": 93,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Boxes/ShapeRoot.lean": {
+      "sha256": "bef1d0f88febe60a545c215e99f917e38c4a235e953803bcfa1f97779345adb5",
+      "lines": 198,
+      "axiomPrints": 15
+    },
+    "Pilot/Paper1Boxes/ShellCoding.lean": {
+      "sha256": "8dcad0cfde22fd8d324c20d16f9f3e36ccfa8ef164500a9f2249dee5b72e41df",
+      "lines": 93,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Boxes/ShellGeometry.lean": {
+      "sha256": "70492bc353d16e6b2373a391655975c9a0f1d4fbc23a09facbbbe27d23c70ac3",
+      "lines": 286,
+      "axiomPrints": 27
+    },
+    "Pilot/Paper1Boxes/ShellGroups.lean": {
+      "sha256": "85ae649768f36189efa0e312fd083fee1e4d4a5dcdb62d8c3e3ea97a7ef25f99",
+      "lines": 152,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Boxes/ShellLabels.lean": {
+      "sha256": "c3f49686f9f5035d519af3de5212e254c4f74786e92c7c069bfc838f4c02482f",
+      "lines": 114,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Boxes/ShellPatch.lean": {
+      "sha256": "dc75b6467dfc8a64f91bf06006191faf243f21008212cdc7a04c0174b5d8d0ef",
+      "lines": 150,
+      "axiomPrints": 17
+    },
+    "Pilot/Paper1Boxes/Stopping.lean": {
+      "sha256": "1cfabb434d445d667fc73adac3354ed78a30cdc321ee02aa4db518e0f2d90922",
+      "lines": 169,
+      "axiomPrints": 15
+    },
+    "Pilot/Paper1Boxes/StripGroups.lean": {
+      "sha256": "581cdb86783077a62d5087c6f433310a2c5eef165de2f2839431f6a555faac79",
+      "lines": 150,
+      "axiomPrints": 10
+    },
+    "Pilot/Paper1Boxes/Transport.lean": {
+      "sha256": "9e0040fde7fa2fb52e80ea3f44acf37d70ca7d31f89a28a1740273047eff2a70",
+      "lines": 152,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Closure/AllMarks.lean": {
+      "sha256": "7b1fd6bcd01e6a924c9fd4229835ac1409b29725a1c8c1e48ae5047d57338fe8",
+      "lines": 93,
+      "axiomPrints": 12
+    },
+    "Pilot/Paper1Closure/AveragedError.lean": {
+      "sha256": "ed7dee58c3236aeca18c1119a7be89bf305f87e73dc8077d4ed95c94353c31c4",
+      "lines": 57,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/BinaryBox.lean": {
+      "sha256": "9b691a6301b53391499d4672a2fc216b95b5bd92c95f5e445caf7790fa22b77e",
+      "lines": 72,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Closure/BinaryLimit.lean": {
+      "sha256": "2d044dc08e1b2737e4b84d666d85b50d2210aa3f7248f276638db10ad9940ea4",
+      "lines": 68,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/BoundaryCard.lean": {
+      "sha256": "043cbd6770f6923e7eda22c0c4f27806edf5fc00f095b9868e1d13ee7b063bfc",
+      "lines": 107,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Closure/BoxCrossing.lean": {
+      "sha256": "7482821ea793ceac9cd365c7977f3c42914758e890665001cd783cbb92058742",
+      "lines": 114,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Closure/BoxInput.lean": {
+      "sha256": "63d12db9015f3ae9c7091568745781b12171dda77a7cb3d4367cc80ce2761bfe",
+      "lines": 107,
+      "axiomPrints": 12
+    },
+    "Pilot/Paper1Closure/BoxTiling.lean": {
+      "sha256": "83e3cf9b95e38dd0de33138146b3f8fedfccdb01d44547db8a0594c46faca9e0",
+      "lines": 92,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Closure/Cancellation.lean": {
+      "sha256": "90d20dd4f4d50a94717aa343ff06e220c088a07095daafd2da60b1201366774a",
+      "lines": 91,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Closure/CapacitySize.lean": {
+      "sha256": "a63b8899cc236a4693015738e5fdb16650683e92ae7639fbc4d55d9be838b2d8",
+      "lines": 36,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/CellCapacity.lean": {
+      "sha256": "067d643952cef320815809c130b3e89953654b59d313fbc991c96fe85357d996",
+      "lines": 48,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/CellLines.lean": {
+      "sha256": "9d411073e6d3337ba709522d2ef195dd03b3705fe0d7cea62b11b4bf23cf19d8",
+      "lines": 102,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Closure/CellRead.lean": {
+      "sha256": "8be4d57d19519577d928b696fbfa78e200f940e62bcc2508151a1613c1031676",
+      "lines": 69,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Closure/CellScale.lean": {
+      "sha256": "8c2a9973d1152f3684d1a53c45bc6e8fea15fd6ae388529f1c42fdce7f777fa1",
+      "lines": 66,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Closure/CenterCorrection.lean": {
+      "sha256": "a48aeccd57ef69d0f0acd93816a8c7b237847bbc8db811e49a956591cb3edda8",
+      "lines": 49,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/CenterMass.lean": {
+      "sha256": "941611196a83f5ac2d4d33abbe0ca2ad1ffb0bfaad8da110318a275a54925cb7",
+      "lines": 63,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Closure/CombinedRows.lean": {
+      "sha256": "5639bbc366358059c4134cf6aa89a10924bf02b744de366ea1aa042b62857a76",
+      "lines": 78,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Closure/ConditionalEquality.lean": {
+      "sha256": "b8498c1105420bf20d07792e5d5ef4f1159ebd74b94c4115f61f09be8a6b07d1",
+      "lines": 114,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/Contraction.lean": {
+      "sha256": "e9ecd322b2cab42915c6cd96ee13b972f025b01e4d42dbd8aec91af95e7f63e3",
+      "lines": 57,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Closure/CorrectedBoxBound.lean": {
+      "sha256": "610f96d1519b3ceaa297934fef9e8ac9e8aea4e39ce3df45e30c2806fd435c84",
+      "lines": 49,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Closure/CorrectionCov.lean": {
+      "sha256": "b86881ab648cc2dc79f3bf7cbb890753af7ad12ae4241a179e1c43c599a943a5",
+      "lines": 76,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Closure/CorrectionMean.lean": {
+      "sha256": "3cfea51ef75855364248e1de0dab74273adf9d6e4463aa6e471e90bf4e669974",
+      "lines": 84,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Closure/CorrectionPool.lean": {
+      "sha256": "a003ca9d7209fcc445573dcd20d5bd42c06eb79a967a0cb918ca503e891089bd",
+      "lines": 103,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Closure/CountMoments.lean": {
+      "sha256": "051fcdd6cfe5ff05ec864f0930556597089e671cf5ba1c95d9055b9e7b447f31",
+      "lines": 132,
+      "axiomPrints": 10
+    },
+    "Pilot/Paper1Closure/CountWeights.lean": {
+      "sha256": "2600f46d83d01766e5503ffa73eb589483ad3f976bdd10d018369b9d160e613a",
+      "lines": 106,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/CrossEstimate.lean": {
+      "sha256": "1833f309f52217afed46b78763cb32ab289e5ab1c00e33dc14239e0329db4214",
+      "lines": 75,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Closure/CrossRow.lean": {
+      "sha256": "ffde82be7a48ae5354f2ecbf692b874a6f48dda7f20a55e755d9219599321a91",
+      "lines": 84,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Closure/Cyclic.lean": {
+      "sha256": "fdeaca4fea231875844a4e4cb127af2bbb6cfa0a1cc037ffa10ec438c21f21c4",
+      "lines": 94,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Closure/ErrorRate.lean": {
+      "sha256": "95b2e55b6503b12bdba360542dbe054c80f0ec2aedee047cdfad92904d660d2a",
+      "lines": 70,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Closure/EuclideanBall.lean": {
+      "sha256": "6a6d42f7a9e532cf91d5d02c23a0799e0ec2d4df265a06e189874e63be650f9a",
+      "lines": 69,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Closure/EuclideanOwner.lean": {
+      "sha256": "22a79ce2791feee4f30d87cb9939f149bd843a7d2e64d835dec66e7a5d4e5f00",
+      "lines": 115,
+      "axiomPrints": 13
+    },
+    "Pilot/Paper1Closure/EventBound.lean": {
+      "sha256": "a0333e84fea890a7f63e14deae41c288368b352d8e5eea5501a182b59f180219",
+      "lines": 59,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/EventRows.lean": {
+      "sha256": "a2fd95f4d8311fd96095f1cc4ae89018285ca310f832444ee8bfe8d9896a023e",
+      "lines": 90,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Closure/Faces.lean": {
+      "sha256": "a1d41a55c05f1c3f3ade4b1baa38266ec8f0a6d0b09f19cd1ce4edf2a42880c2",
+      "lines": 131,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Closure/FillMoments.lean": {
+      "sha256": "4e17ed368f55ad5cce14a32aa10b7b9b1d37881a3398c92c4fd33ff5bced8794",
+      "lines": 85,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Closure/FiniteWindow.lean": {
+      "sha256": "93c1766eb788b6bfd311c23c66fb210216b6652eb35d9dad894370a0bdeb70ba",
+      "lines": 80,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Closure/FixedLaw.lean": {
+      "sha256": "2434083ee6d09bea95d0a27bddd26523e757008c9ac40710ac910dc94a1415e9",
+      "lines": 54,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Closure/FlowInput.lean": {
+      "sha256": "6db138658bec7cb91b310b382c4f2682e11bba7499c4917c2a28f34b316102e3",
+      "lines": 92,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Closure/FluxCount.lean": {
+      "sha256": "5f34932b9364e96a46393ad82a10d52875351647f16442971e756d02bf7087a6",
+      "lines": 91,
+      "axiomPrints": 10
+    },
+    "Pilot/Paper1Closure/FluxLocal.lean": {
+      "sha256": "011b3525323e515df26d6d3041ae2a2a143f823b451e11b6f32c0c376b4ba50c",
+      "lines": 51,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/FluxTranslation.lean": {
+      "sha256": "026111b691662962bf6ff0616b4f813f18806e7d28833ab52fd9ec6d5eb10879",
+      "lines": 63,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/FullBoundary.lean": {
+      "sha256": "33cea2cb04c13174204bf2920865fb9467d9657a73c094812afcd65ac4fa5617",
+      "lines": 43,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/FullEntry.lean": {
+      "sha256": "35b37a367d9d19ab96fb3e3c1ef5e5aed9a35b421d6d4f3f7c8b630612565763",
+      "lines": 57,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Closure/FullRow.lean": {
+      "sha256": "ea862307322fa3598079ac5a7e78def28ebfea50145a9c6556baaf9a14779714",
+      "lines": 52,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/IndependentMarks.lean": {
+      "sha256": "20286bfcaa38f07aaff73f409de6abe9eb4dfb5315a15aa660956a1dce28ee3a",
+      "lines": 75,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Closure/InsideRow.lean": {
+      "sha256": "15d34981910c76a8a39dbe2af1a2dee7120b62bf8847e431d4944181d7d32780",
+      "lines": 82,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Closure/IntegralRows.lean": {
+      "sha256": "2fe5d8971d0c28472d7fa3cc0ca274a0e9f038922c2161f04de24e94022fa7b0",
+      "lines": 61,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Closure/Interface.lean": {
+      "sha256": "98fe7324a1373cdeb42e6a791bc052b9e004efa8d3f13b2f5080b0c0e9fb9ef2",
+      "lines": 91,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Closure/JoinedAverage.lean": {
+      "sha256": "d678f0e84b18fb2565670d661e5568b45f5dc0c8a70d23d11d616241ce19b410",
+      "lines": 57,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Closure/JoinedInput.lean": {
+      "sha256": "fa0f01979ad87fbd7c711e114e24b39385114158047dcf16bdd0315a859c8df7",
+      "lines": 74,
+      "axiomPrints": 13
+    },
+    "Pilot/Paper1Closure/JointInput.lean": {
+      "sha256": "9a7393d499724a77004393aa6038e802316c0492ed266f87609cf706411c97b1",
+      "lines": 101,
+      "axiomPrints": 10
+    },
+    "Pilot/Paper1Closure/L1Limit.lean": {
+      "sha256": "1f4ed0866216f2a0b5d93a41d9dd996f58e45f0129a6f167a55d7336fcd9b1fa",
+      "lines": 43,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/L1Topology.lean": {
+      "sha256": "60655e1b556047d3f9381398caf6aa2b820b84123b4647522129b33efb50a10a",
+      "lines": 62,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Closure/LegalProjection.lean": {
+      "sha256": "5db29c40852bfb499ece5e16710703023bf575e617bc29c7e5e4dd298103883c",
+      "lines": 89,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Closure/LexReserve.lean": {
+      "sha256": "a8a804facd26dc367ff317fa395006657a48b2a9d54cdc4f427ab0ba0d8496d5",
+      "lines": 76,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Closure/LineConvex.lean": {
+      "sha256": "9724e6e4b54f1b42c35713625c4867f1912e0297f2704cc9739a43fa328fa9a3",
+      "lines": 81,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/MassTransport.lean": {
+      "sha256": "e805c878eb71699484fc83ce10a6ef64b53a488dabcb42ceb241c477452787da",
+      "lines": 97,
+      "axiomPrints": 10
+    },
+    "Pilot/Paper1Closure/MatrixEstimate.lean": {
+      "sha256": "7618e195fbe70758ea2f4de9ab762f4ec320afa82ae465bbff5ed35363bde6de",
+      "lines": 86,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Closure/MatrixParts.lean": {
+      "sha256": "b4715e88966b8f1dfbce6079ca35840c8016c3062a659603d9baba828d1c2fa0",
+      "lines": 84,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Closure/MixedRow.lean": {
+      "sha256": "50355cc8150df4bf2dc1767453c4224fef070660bc876003f5480c0f64cfae5f",
+      "lines": 73,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/NoiseMass.lean": {
+      "sha256": "618f023fce43c84e2fd7507383b69d52994242d73c7274ebeebc918989ae60ef",
+      "lines": 31,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Closure/Nonempty.lean": {
+      "sha256": "477d99d72a944c4000ebcfde744baa71c8ea7a58d3b780c9f9e094c19affc804",
+      "lines": 33,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/NormalizedCount.lean": {
+      "sha256": "4e746cb1acef4d0437b9897f0578ca18096dff42d3bff37773b241cac9ebc25a",
+      "lines": 44,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Closure/PairSigns.lean": {
+      "sha256": "774e4c9793d5998e6ba636a61b644b863b9acf0c1dcf522a43b15f10392c079c",
+      "lines": 56,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/PartialSize.lean": {
+      "sha256": "488e0165ad243c163e889a7cd96144001ad9eb109b3e6bb609df4902a718aae5",
+      "lines": 66,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Closure/PlaneMoments.lean": {
+      "sha256": "03535a707155a602ffa43f239ebf0b0134f0c9cd44625a700fc6c4173996f0d5",
+      "lines": 105,
+      "axiomPrints": 10
+    },
+    "Pilot/Paper1Closure/PositionRows.lean": {
+      "sha256": "7c1e7c4428a2b675a221b53eb3098f9ece320ced97fe6df8fc063b0670411dfb",
+      "lines": 48,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Closure/PositionStep.lean": {
+      "sha256": "1d76af8a5f68c4ab6480765e4c8934e56957acbfe6774121c82a9fdff8fb9378",
+      "lines": 54,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/Range.lean": {
+      "sha256": "af0a0c1813f0af7a3b21ec3285f455bd8c5e4676d7561a1f79244a262638b927",
+      "lines": 69,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Closure/RankFill.lean": {
+      "sha256": "bfe9bd0f3d029a097a2bacbb3c37bdf75acb00b93738b8ab224315ebaf5e9cc8",
+      "lines": 72,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/RateBound.lean": {
+      "sha256": "b35eff41a7e022335659b8a9fd50150b1662e8375f758aef6bf0b13706cc5a0e",
+      "lines": 55,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Closure/RationalBoxes.lean": {
+      "sha256": "27616d3df196180ccbf9178a103acbcbbb0116e6c3340e22941ffa48e879f821",
+      "lines": 117,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Closure/RealBoxLaw.lean": {
+      "sha256": "b4f861178f09d8899a88bcb719c9788bf6fb1e77eb055fba7b9d4e34543a29e1",
+      "lines": 66,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/RealClosure.lean": {
+      "sha256": "7441ea43a6d15180e4dcadf6930e62d05430dd9aea244bf48ededa846cb544a2",
+      "lines": 51,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/RealEstimate.lean": {
+      "sha256": "15a4c4f261c1f6f9efe86c3eac705553179f9822216b735bed6e1b0ac5b64ac8",
+      "lines": 71,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Closure/RealFlow.lean": {
+      "sha256": "214e4d12d05f93b1ed44517673ebf8e4ff3abf1483926b330f58099a4439cb71",
+      "lines": 63,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Closure/RealSigns.lean": {
+      "sha256": "40f7548736817e560fc09451c17237ac2cd13c71a6c60c7092ae7c23672850af",
+      "lines": 95,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Closure/RealTopology.lean": {
+      "sha256": "73d090007f909fedce2a759b2b620f396c1d22dfd988cdef487a798ac78d071c",
+      "lines": 90,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/RefinedAverage.lean": {
+      "sha256": "38d85fc3a7057e505d3e7fd27c47d4e47fe440319f072b7c8b9d02b415b61227",
+      "lines": 79,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/RefinedCross.lean": {
+      "sha256": "7aa379a11cedcdeb6afe92937ea0b30a845f4b2b30b02855b5c7ffd1f1c6d1b3",
+      "lines": 65,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Closure/RefinedInput.lean": {
+      "sha256": "8f325e4863bc078ed6e9d08ceca9dab5d7b6c991ab46ee942b592db9431a77a0",
+      "lines": 114,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Closure/RefinedMean.lean": {
+      "sha256": "842c2c0708ee7070e832d1cde07eb31369fafb8dee3ce7d93257f8647c5d373a",
+      "lines": 83,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/RefinedRemainder.lean": {
+      "sha256": "96d1229f623fb739f3ea34e0d6a4f683e37fec20002c8c1b45fada5b910af7fb",
+      "lines": 66,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Closure/RefinedShift.lean": {
+      "sha256": "94e1284eb3ba590c1a5828abf1e3267de002a822058393f80be35d8700c1d24d",
+      "lines": 46,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Closure/Refinement.lean": {
+      "sha256": "e37200b81709b78953e70fadd811b37b3084f94f6b4d4bfe50af24a025d606ab",
+      "lines": 105,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Closure/Regularize.lean": {
+      "sha256": "897ef106f76c34a5ff172aafac83a2f71a39f34d6bba970e5997ba2fc2b8b8ce",
+      "lines": 67,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/Remainder.lean": {
+      "sha256": "d6b21255d05cb0bdb67b810218e3cd273a2623244fafaf7514cfb7718b3741b6",
+      "lines": 75,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Closure/Reverse.lean": {
+      "sha256": "3ebf08e9e8c18ba7a9508c84df69e033390409bae44efe8ab955513f0cd7fbe0",
+      "lines": 31,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Closure/RigidityAnnuli.lean": {
+      "sha256": "22828d35f665fb03225d2bf54f27cc1c629dcbf0b386187df70625eb44a0dbc6",
+      "lines": 76,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/RigidityCut.lean": {
+      "sha256": "75ba31cf6d1bea94fdee3938b8913038b7d7f522df6760e09449d38f3deeea14",
+      "lines": 115,
+      "axiomPrints": 14
+    },
+    "Pilot/Paper1Closure/RigidityEnergy.lean": {
+      "sha256": "ea767f7213790e7ad0bb81f9748d4bd9c95c15d3953b5b848224f0dbcfe46f4b",
+      "lines": 94,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/RigidityRecovery.lean": {
+      "sha256": "7a7d39405204624af9740556034daab484e5949fe1c5a18cae160cf89c19907c",
+      "lines": 106,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/RigidityVariance.lean": {
+      "sha256": "4ce02ab006352564ba1e86c8793f9027cecfac06a36aaeea1625f1b9824a33ca",
+      "lines": 41,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/RowNorm.lean": {
+      "sha256": "cd8482ad98c51522d16bccf12b84e2183781c579029fb7ba82753916593ec4f2",
+      "lines": 45,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Closure/SamplingNoise.lean": {
+      "sha256": "5f6579d673a318b86bdd644fce0fb1fa700be7920fcfddd1e6077a297c9dd628",
+      "lines": 97,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Closure/ShiftIdentity.lean": {
+      "sha256": "392af2060434fe622d7557942cd5b201e4e17662b9778027662e93a26a39cb92",
+      "lines": 66,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/ShiftLaw.lean": {
+      "sha256": "a12641da7377b28b3817dec36e39b6c97728dc2068559717b59f70395a99bab6",
+      "lines": 96,
+      "axiomPrints": 10
+    },
+    "Pilot/Paper1Closure/SpectralHessian.lean": {
+      "sha256": "2d8b7bedb31a099bbb3b1a7a54ccf48a3798c06ba89dc4b579352faec895191f",
+      "lines": 87,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Closure/Spill.lean": {
+      "sha256": "250a3e6386de566888b48f843343f4cadbee8c7679b58931fb756cd44bde2fdd",
+      "lines": 85,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/SpillProbability.lean": {
+      "sha256": "6076950ad325529c0ad82f502b614a757e362564c1acb0b51113500c009e2426",
+      "lines": 100,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Closure/StrictSpectrum.lean": {
+      "sha256": "bc990929dd11dfab51d650a0e919301afc5d3e181bf6bcfabfc8f366a088eb33",
+      "lines": 125,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Closure/TicketCross.lean": {
+      "sha256": "8eb5ee6338744ba760241f6065e6026cbf288522cdf4158841f570b14645a881",
+      "lines": 67,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Closure/TicketMoments.lean": {
+      "sha256": "eea7cb610e362371af5e361be096621c9437acfedcde8382137d3d4aa06754b7",
+      "lines": 92,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Closure/TileBoundary.lean": {
+      "sha256": "731d01b5749dd92ac5740a746f9d35fa38789c6e52706d53f6362a0d5e44015e",
+      "lines": 76,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/TileCount.lean": {
+      "sha256": "6eabd4ca786b5c35543d9819ab6804f02b409e37ee04dc72f1887283c72c26a0",
+      "lines": 79,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Closure/TileGeometry.lean": {
+      "sha256": "24066d0ac11de548cbc25db8176d20a11f1e49ef407e71e5f2c0e13bf5a8cc79",
+      "lines": 50,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Closure/TileLaw.lean": {
+      "sha256": "4c742d207d64c1e70222a21492450f526d2ec903c082f74d75b577a88bf269e8",
+      "lines": 100,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Closure/TileMass.lean": {
+      "sha256": "42131e6d0f5d0b154bb61d500d5e6f6a11448296483f89b84806f444c72e71b3",
+      "lines": 51,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/TilePosition.lean": {
+      "sha256": "df66cd38e36f141f5c297e17e495ca7f69d2492fbcc128d4e1f926aac691e29e",
+      "lines": 113,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Closure/TileProjection.lean": {
+      "sha256": "68dae6212385001a968047e0aa06ebfabfc12f578a637ce7458f2b599fd01bd1",
+      "lines": 68,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/TileShift.lean": {
+      "sha256": "e257dd8a0b6b3c727445b5d1425677f0dac8749c4b7dce4f6ff77cc219b027f6",
+      "lines": 103,
+      "axiomPrints": 15
+    },
+    "Pilot/Paper1Closure/Transfer.lean": {
+      "sha256": "03ff691b0a3ce5a8dda077ad7e41aa671614c947bcae23b3af92b39b1d32a79f",
+      "lines": 81,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/Unconditional.lean": {
+      "sha256": "bb8cb88b2dd285df838405d63c9c270bd27881354819762010ff2813ca332f4a",
+      "lines": 59,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Closure/UniformMixture.lean": {
+      "sha256": "c59eb1b9aa25383eed9e5b525b78d6514e55034f5f12b1877c4248e12691c3b8",
+      "lines": 95,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Closure/WeakLimit.lean": {
+      "sha256": "c25ff1645686a90e9bbd3101bbb9771c5083677a627b2f134ebcce46b5c71ef5",
+      "lines": 74,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Closure/WeightedRows.lean": {
+      "sha256": "61c2bf706ac90c4b556a500764c6dadf06a3048047c3222fa2e9139415d7874c",
+      "lines": 104,
+      "axiomPrints": 10
+    },
+    "Pilot/Paper1Closure/WholeAverage.lean": {
+      "sha256": "89b770519f9640548a2f18c398ff4f1acc173b8f14e384066467d01d387d8ff3",
+      "lines": 111,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Closure/WholeKernel.lean": {
+      "sha256": "9a9bc3a92f48502f87f84b93d6db86deaa38093e67ca9c9bd7d8ccd7e964bbe8",
+      "lines": 61,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/WholeRule.lean": {
+      "sha256": "9449cb683f1d6b409a8224533487ac37a693c3f753e5152efb221094dcbe47a2",
+      "lines": 43,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Closure/WholeShift.lean": {
+      "sha256": "dca86d24e4626daa7392bc4983e29733dd4d6b314a317df011fd93ea90de12e9",
+      "lines": 59,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Closure/Window.lean": {
+      "sha256": "6353e1d3385748255faca1ad65dda0a7fdbf95d6fd5747e452d693dd7e9e1275",
+      "lines": 96,
+      "axiomPrints": 13
+    },
+    "Pilot/Paper1Closure/WindowMass.lean": {
+      "sha256": "8adbe23a8c341a4bc08a755704ace9f1229ce48637acecd3841312e3aab0d5ae",
+      "lines": 35,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Closure/WindowPairs.lean": {
+      "sha256": "816e7c9e86e045816c896b6153bebe8550689b881726f3c0d3d4681c96ee55e0",
+      "lines": 96,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Full/AnchorDensity.lean": {
+      "sha256": "5eb22c819977eb3d0aaa5107059df635c51c768f40c6238676b08cee1b691cc9",
+      "lines": 373,
+      "axiomPrints": 30
+    },
+    "Pilot/Paper1Full/BlockInfimum.lean": {
+      "sha256": "bd3e370862d2c31336ee31927fa0db0eef7da4ba7897d5a51685de78d91b848e",
+      "lines": 47,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Full/BlockUpper.lean": {
+      "sha256": "0f84491f15f3a31bf9854ba928e389258e9d95ca675a475ee00f8a8d298e2b8a",
+      "lines": 49,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Full/CellRound.lean": {
+      "sha256": "8064936eef68fdb1ed5bbc20fadcdada73d8af6d75b8b5bf545467abe2b2a1b3",
+      "lines": 200,
+      "axiomPrints": 21
+    },
+    "Pilot/Paper1Full/CellTransport.lean": {
+      "sha256": "04c1376efacb08091e852d7434f5eace960fa75ee56bd4da1b472a66fcb77b5c",
+      "lines": 112,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Full/CellVariance.lean": {
+      "sha256": "c1ae1af353a0f4766e8d350696e12973cf3cf243067e22aca7a8af17c825e3a1",
+      "lines": 154,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Full/Conservation.lean": {
+      "sha256": "d7594846d5c50bd8181bdaf9507734caecc5faee79f777677ff1f1e728a06b65",
+      "lines": 380,
+      "axiomPrints": 20
+    },
+    "Pilot/Paper1Full/LocalFill.lean": {
+      "sha256": "88448467ca44c6dc021bfe04e0c8213b1b46e99dd23ed6ecfaf281b55f525b58",
+      "lines": 130,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Full/Prediction.lean": {
+      "sha256": "c28bb493c09b7b5c767cb190a565c47eae725cc33ec3a01fe7c23a73cd8c9bf9",
+      "lines": 331,
+      "axiomPrints": 13
+    },
+    "Pilot/Paper1Full/Resampling.lean": {
+      "sha256": "1367568712814d00802f99c1d9fabf3d0fed8e55c19ed3ac473138ea142e2bd0",
+      "lines": 562,
+      "axiomPrints": 30
+    },
+    "Pilot/Paper1Full/RiskSummability.lean": {
+      "sha256": "c0121d5662419180fa78a8f5d29c08458e946ffc06522349bca39c02a6afa5a2",
+      "lines": 514,
+      "axiomPrints": 25
+    },
+    "Pilot/Paper1Full/TorusAnchors.lean": {
+      "sha256": "b70a43985366cc038e90e518af5eb732c328d8942eb7ec7c35dc291a3ca5d48a",
+      "lines": 146,
+      "axiomPrints": 10
+    },
+    "Pilot/Paper1Full/TorusCoupling.lean": {
+      "sha256": "9d1bc44e21c81a02c02e95c24d9f378be25ec4851e3707d571230cf0b6e1746e",
+      "lines": 631,
+      "axiomPrints": 28
+    },
+    "Pilot/Paper1Full/TorusEstimate.lean": {
+      "sha256": "b6680bf0a5735cc7c573ae93f87faca11f735c1d34d46e664168932183b4fffc",
+      "lines": 101,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Phase/FluxReal.lean": {
+      "sha256": "059d074c98c0d22324cd7ecd9d1184a94d80caddccedc4b879636852246575cb",
+      "lines": 311,
+      "axiomPrints": 21
+    },
+    "Pilot/Paper1Phase/InverseFilter.lean": {
+      "sha256": "22da40638f7340cb1ee8c9dd5509b3974c43ace79e9b52b518b41f8642259247",
+      "lines": 511,
+      "axiomPrints": 26
+    },
+    "Pilot/Paper1Phase/RankPhaseAddress.lean": {
+      "sha256": "5c0810dcb99f30052d232b7220f1dcf9a425f2a4c8f02ab6e0dc46be8183051d",
+      "lines": 107,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Phase/RankPhaseBase.lean": {
+      "sha256": "2cfb073b838f4f6a706bdd7c9454fc251be4ae552e5ed810cc331cba7c3e9ebd",
+      "lines": 89,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Phase/RankPhaseBlocks.lean": {
+      "sha256": "a5653b8ed31d0017dbf6634e345ecf43ab05bb19cfb6454245fcb1d2514fbcfe",
+      "lines": 92,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Phase/RankPhaseConvolution.lean": {
+      "sha256": "092aefbed7ce7842f1f2a9483a2f7db8c934bdf787cab1b702e8537f7f1cbf72",
+      "lines": 74,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Phase/RankPhaseCounts.lean": {
+      "sha256": "4e3884dec6220d75473dedb01b410b42db2124e67cd76873f3b26b4a2000d6e5",
+      "lines": 111,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Phase/RankPhaseEnergy.lean": {
+      "sha256": "7b99040a03345cd57ed15a03e1fdbf6abdf860ee84805084fb60079cdab4b665",
+      "lines": 98,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Phase/RankPhaseEvery.lean": {
+      "sha256": "9e9e61786e9dc5b694643643e328cd345c6c9c6504528ff8a32160b6515a7e57",
+      "lines": 27,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Phase/RankPhaseFactor.lean": {
+      "sha256": "5b31c2a6da72c0b7c7290a8cf8710fbd9a058310e409ac4c2298e376626fa439",
+      "lines": 88,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Phase/RankPhaseFejer.lean": {
+      "sha256": "4d39749b8bc657364713c1f79a272cb1f3fa8cab97356babb4e5e355cedaa032",
+      "lines": 101,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Phase/RankPhaseHessian.lean": {
+      "sha256": "59e8ad5be3c3a66de776a9c701e88213ef02a764581a91f39c4644a9917c91ae",
+      "lines": 97,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Phase/RankPhaseKernel.lean": {
+      "sha256": "14909d972ddc133b6448ab525565b1e6cc2824d56cfbd8734509e38c7a057bba",
+      "lines": 90,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Phase/RankPhaseLift.lean": {
+      "sha256": "b63637b6265ab23b1ea2ac7715e926d7e109e89be92521c129be3592f525183b",
+      "lines": 93,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Phase/RankPhaseMarginal.lean": {
+      "sha256": "084e89485e6d38b1f4511aace2c3de34c17abb972435a4a633b42cbf684668eb",
+      "lines": 29,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Phase/RankPhaseMass.lean": {
+      "sha256": "24bf5f23ce678f0e03dfc3c606848ac93753f7eb5b07e66709ff02daa8bc77f0",
+      "lines": 62,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Phase/RankPhaseMixing.lean": {
+      "sha256": "72eb2ffde3319775ba930d3cab0b8ab7afa3fcc82fbd48fc0d972a6ddc2fd115",
+      "lines": 81,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Phase/RankPhaseObstruction.lean": {
+      "sha256": "7aa2c12764bc046b4f827c0eae57064633b37503a7403b0804a2b37515d1801a",
+      "lines": 72,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Phase/RankPhaseOrthogonal.lean": {
+      "sha256": "7409eae0b62989153714ca61ba189f3faf77d99d7a203c9077dfa2c9f7812be8",
+      "lines": 93,
+      "axiomPrints": 10
+    },
+    "Pilot/Paper1Phase/RankPhaseProduct.lean": {
+      "sha256": "012bb5d96ef678d01e2ef384d5ea5ffce6c10af642c66a227ca9e4c23c59be76",
+      "lines": 62,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Phase/RankPhaseProjection.lean": {
+      "sha256": "612d18d90784c3c79fd717b48914a4e1d92a3fdde13551a0b818825bfed58220",
+      "lines": 86,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Phase/RankPhaseRational.lean": {
+      "sha256": "e0f220ceddae122e309972aea9b1a654f872872510aa2ac9143ea3a86945c8b7",
+      "lines": 96,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Phase/RankPhaseReal.lean": {
+      "sha256": "f7d5bcdc223cfad10348febdd052ff6cd14a88c55e5271e1578d3d00a95f65e4",
+      "lines": 24,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Phase/RankPhaseRealize.lean": {
+      "sha256": "fc0260c9a3bea860e457e818165507a50a1dade15b5d2786bc64ce5e6e52155b",
+      "lines": 98,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Phase/RankPhaseSegment.lean": {
+      "sha256": "f0e0ca0e2d27f71e9bc06a14c10500ca2a0b3daa3a51a24fbf15047627acd4ac",
+      "lines": 153,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Phase/RankPhaseSigns.lean": {
+      "sha256": "f5e405e7d940c43c78d702c63e1aafc5128dd4af2e23a4042e8a279a2c23616b",
+      "lines": 101,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Phase/RankPhaseSizes.lean": {
+      "sha256": "8f3abfb0c786ab4935f3fa1fb3915e2236e04a1f066e0e136069227e027760f2",
+      "lines": 58,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Phase/RankPhaseSlices.lean": {
+      "sha256": "aa73cea27958c95cf56538148a2a24128274022986c147553471a68d6c38b095",
+      "lines": 92,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Phase/RankPhaseSupport.lean": {
+      "sha256": "e8fcb19a5302887ce02dea12bf246eaf7da332c8a41d6a363660d71100aff54e",
+      "lines": 113,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Phase/RankPhaseTransfer.lean": {
+      "sha256": "a5417ef43545f6ec4267d9bc0bef1a593645f14495cd9af5e8dae5c6871f0119",
+      "lines": 46,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Phase/RankPhaseVariance.lean": {
+      "sha256": "228e572405ef862e06610a30e47d31dc4299d3018863290dc09f8a5e4c5f2e7b",
+      "lines": 70,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Phase/SpectralFilter.lean": {
+      "sha256": "a5f5be5694f8de7617d78abc2c7c3107726e0610acc5f1d979bfebbb974cb6e4",
+      "lines": 106,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Phase/SpectralFilterAngle.lean": {
+      "sha256": "c2776434b511c793cae4bdb166f7944acddc14f3a65de2196c611ebdd28110c5",
+      "lines": 71,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Phase/SpectralFilterAverages.lean": {
+      "sha256": "56be48927fa5c62fe076e0e5fe684206a34965a3f7dcc8d0ac3f046453be8d83",
+      "lines": 88,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Phase/SpectralFilterBinary.lean": {
+      "sha256": "fdfbda518caee2287f9e5019118ed3bbdccf44fd2f253c8666b2f8bd35fa0f26",
+      "lines": 43,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Phase/SpectralFilterCenter.lean": {
+      "sha256": "3fb1bdb64e78d8132e4280ba195cfb08424a42abfe41143bc3a3d00f44c8e55f",
+      "lines": 100,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Phase/SpectralFilterDensity.lean": {
+      "sha256": "c4b86b33f8272c01acb2d5f34f1b71305fd13e361fc69109b5065d8c069d9798",
+      "lines": 86,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Phase/SpectralFilterExtended.lean": {
+      "sha256": "297c40fe395f8162e5ba1845923dcddc541801aee6666c1e7a2f2c6d53e8ce96",
+      "lines": 53,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Phase/SpectralFilterIntegral.lean": {
+      "sha256": "4ee8ae3d105c8e25c2d77ee92d81e4f9c3e38de22181831f9a728039394d8a94",
+      "lines": 69,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Phase/SpectralFilterL2.lean": {
+      "sha256": "1a2f5dc9655657e82d4b5ebd1d4d00cb99f6d78cc7e72168db342e058909b0de",
+      "lines": 85,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Phase/SpectralFilterLag.lean": {
+      "sha256": "c747ffdca3bb3fbb9944cc07179489b8e56cfcfad194c09d4fe09946a64ae350",
+      "lines": 72,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Phase/SpectralFilterLattice.lean": {
+      "sha256": "b88949a4ba1ef6c74667a5b2b331e17e0ca379ac81abcf7f6a115dc459793493",
+      "lines": 48,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Phase/SpectralFilterLines.lean": {
+      "sha256": "108944200b6bd91f0601ad19bc87fd3cb218321f2760b738eac8867c6d0ea4d0",
+      "lines": 67,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Phase/SpectralFilterModel.lean": {
+      "sha256": "ea86e73f0658d5fe67595c65be58214c5dabfe556f3d94dbb56d94f72d6d2eb5",
+      "lines": 81,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Phase/SpectralFilterOrbit.lean": {
+      "sha256": "4a7f0f3defd9e2688dc38b5b182c8d0840a33a102695a484d00a195e4ee3c0ae",
+      "lines": 49,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Phase/SpectralFilterPhase.lean": {
+      "sha256": "e2bdad2acee10028a9dd1c24054c3415275f819ae999107230e9a2b697b8e3f7",
+      "lines": 37,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Phase/SpectralFilterRoots.lean": {
+      "sha256": "e035e1531e08d6e7394ca3c2d9384ce2a38948208400616bf6f21d3d801cebcd",
+      "lines": 50,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Phase/SpectralFilterSpan.lean": {
+      "sha256": "b36f12aab37dd2829a461e0d92e2a29416d1fa0da45ae77bb51fd786130347a2",
+      "lines": 102,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/BarycentricKernel.lean": {
+      "sha256": "4ef1d418194097497af921036477641f32a5206f502969b15065f5fab772b324",
+      "lines": 299,
+      "axiomPrints": 16
+    },
+    "Pilot/Paper1Tail/PivotalBudget.lean": {
+      "sha256": "4881a8fcabb9954e12e26268e2e174e9a2002abe2a105bd841917c9b081de807",
+      "lines": 54,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PivotalCell.lean": {
+      "sha256": "2648d25b17e98b040bf1d187cbc6974f39ed7d6b49f684ab9edde8c29b87f04f",
+      "lines": 85,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PivotalCompare.lean": {
+      "sha256": "0e4cd9fd5ec827d9f6013c6ec1c3ec9231fdc740feaa9d944e0a331de63e8e2b",
+      "lines": 77,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PivotalExpect.lean": {
+      "sha256": "168e50983529b8c51980f1a7bea20a90e69ed4db8187169e9303639240efd850",
+      "lines": 74,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PivotalFreeze.lean": {
+      "sha256": "7a924c88f0afa887d7f9f958111ee22f05d896f969293af84c0f34844490f678",
+      "lines": 88,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/PivotalFresh.lean": {
+      "sha256": "e5af5dec937cfff3976fa9684657abe4f58b97829212a5b4a158ea99c0934293",
+      "lines": 65,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PivotalIntegral.lean": {
+      "sha256": "449b8c179081377265e1d9306d8b46a4c040a8d5006dcabafff8122787f5f4f9",
+      "lines": 63,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PivotalLaw.lean": {
+      "sha256": "e5248dc1ecca40b44089f033a054edea562fa9a1b4da6da750e25e9c545cd2f5",
+      "lines": 80,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PivotalLimit.lean": {
+      "sha256": "1850a2d2e5ad9b86fafda269764637ac5cee9ff9d932b28569829d11ec684e9a",
+      "lines": 75,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PivotalLocal.lean": {
+      "sha256": "7cec178580d6de18d33ae80bb913fd59907bf7c8ae5d68b2471dd275254819a3",
+      "lines": 63,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PivotalMeasurable.lean": {
+      "sha256": "5ad62972c1ae4d7b1f6943e577e52f6630da8d07bcbebe303ef28941ba74ef45",
+      "lines": 80,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PivotalMoments.lean": {
+      "sha256": "b499511006f3f90d187b50665173f9f896bd5b4025fb99d601c13bd16fa51791",
+      "lines": 66,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PivotalPair.lean": {
+      "sha256": "ff80af4ac2932f62c223343509f56e180de951abef7280cb1a895d31d40f8426",
+      "lines": 75,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PivotalProcess.lean": {
+      "sha256": "30a67cef73da62a4cb5cf1af934ea3d7ff18b8fe3a686567493ed89bf01df4f2",
+      "lines": 68,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PivotalRadius.lean": {
+      "sha256": "87af05ef0a6cc3b6576453fa64bfb1abe2509faa7ad7fd980e7ff87528bd70c4",
+      "lines": 85,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PivotalRead.lean": {
+      "sha256": "6ae629b8a6001d1fd35898b40ebbc34df3cbe296414269c264e86cff4c3c9dd7",
+      "lines": 49,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PivotalRow.lean": {
+      "sha256": "56bb59ef6be7d93dc6a6bab29d31fa7b828b7ef328ca607cf855277a656ea1cf",
+      "lines": 71,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PivotalRun.lean": {
+      "sha256": "463c8f94832b07eed69454e380a6871b651b8ee172134d29cdc519278f91714a",
+      "lines": 106,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PivotalSharp.lean": {
+      "sha256": "850d7259c2c8503ce25f4e75dcc45c67be39b5e920cefb8ff88c7f3d7a467829",
+      "lines": 36,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PivotalStage.lean": {
+      "sha256": "2f799d6b15d068aea4a0c619a00b9ff83d22aa985fdd0f3109e7c707e1d3dc80",
+      "lines": 82,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PivotalStream.lean": {
+      "sha256": "29c4a1fd1c619e6667775dbde5e592d22abb8948e6699a43df591d7d6f22de71",
+      "lines": 110,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PivotalTail.lean": {
+      "sha256": "a239bc0cbd1acdd3a155be42c4ead6900237bd85c238f3c6183fbb3ee18e699e",
+      "lines": 96,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PivotalThreshold.lean": {
+      "sha256": "4808092c48daa781d96d9e3aaa2ecc138209e954abe22f1099d84d0a4a5a333c",
+      "lines": 47,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PivotalTotal.lean": {
+      "sha256": "e9f17577129294372f89fe84d8fa615867813ca232f92114b0cf8f2b7349c1d8",
+      "lines": 91,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PivotalTransport.lean": {
+      "sha256": "07b8db66d6993b627bb88e7447aa9be38ac3e07c9766ca3110ccea921fa1a067",
+      "lines": 95,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarAction.lean": {
+      "sha256": "100598c1dd0e9a67ee17cb6a91cb44169d44f243b90f5a64ac9123da155c3cc8",
+      "lines": 72,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarAnnuli.lean": {
+      "sha256": "5b3e3bc7f451a420abb12519086d9c99a37c8349e212a11200f8126537d892d2",
+      "lines": 79,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarAreaWeight.lean": {
+      "sha256": "0947dafb8d849daa84db3c3d3ee779628aece95dab269726945dc830fb0c40d4",
+      "lines": 69,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarArrows.lean": {
+      "sha256": "e195a2d4ee26887ce792d52c2b693746bc6374139cd92a84c9d3a035773558a4",
+      "lines": 50,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarAverage.lean": {
+      "sha256": "1b1c70b65c20a70bc596f18a050d0e7a9f08e7d39ad07884f5260aa6ad3d2352",
+      "lines": 76,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarAveragedCounts.lean": {
+      "sha256": "c1d466a86fc2a7ee2c93dfd36083f3c35ae752e0d644885d1dbb803ae305601d",
+      "lines": 53,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarBallot.lean": {
+      "sha256": "257c5438c38dc1f50e992e5c791ff0b2e05e452717d89618f86094a44fa7d23e",
+      "lines": 113,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PlanarBallotLocal.lean": {
+      "sha256": "94c71a5a80c436941b5c17a4512c585cf4c95ec4ad3afc38fe48fc348813ef3c",
+      "lines": 59,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarBallotMeas.lean": {
+      "sha256": "b2ec81323ecb0f3aef4c48f4f183a65ac7e28df6d8857a7ba8cefeac23cecec6",
+      "lines": 73,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/PlanarBridgeArea.lean": {
+      "sha256": "eb6aa1098053179d227ef48338a53e0ce7a3104c645183d8063f7cec7b524dc5",
+      "lines": 66,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PlanarBridgeArrows.lean": {
+      "sha256": "3748702b246ab7fffd7d5e8b558b80580a6679107b655d51a7b680cd507d4ff8",
+      "lines": 32,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarBridgeBound.lean": {
+      "sha256": "a5f9eb2f93a69763020ed32032bbbebc685441590614f4206b1339ccfa4842bd",
+      "lines": 66,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarBridgeBounded.lean": {
+      "sha256": "95fc79072e1a60728abbc81f4919db95461e7b4c68377ea2e9829d272042c4f6",
+      "lines": 55,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarBridgeCells.lean": {
+      "sha256": "10aa33aafe60cddc54c905b77310baadfcbb0ba679cf52ae91ee2aafacd52356",
+      "lines": 41,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarBridgeCharge.lean": {
+      "sha256": "17baba7c120261ce0d412d4af5e40c59cb175d6a5141891fbeb750e183af2623",
+      "lines": 96,
+      "axiomPrints": 12
+    },
+    "Pilot/Paper1Tail/PlanarBridgeCounts.lean": {
+      "sha256": "2c070e59e73d044e2eff5002daa7f7a244dbd9d2dbb57787bec9a1ed5d8487a1",
+      "lines": 52,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarBridgeDiscrete.lean": {
+      "sha256": "698cae11ae14c66d9344ddbb8541531a02acae74723301e3623a8673347dff1a",
+      "lines": 74,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarBridgeExpectation.lean": {
+      "sha256": "79f89cf9f15ca4f978f84c56ba03f0db7fe54d7ed990fb81a1ae33c51b44abb8",
+      "lines": 61,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarBridgeFiber.lean": {
+      "sha256": "a3a968bb6e2c6182a9ee062632164c79665ffd9384d8b467e7e5947a60ed6087",
+      "lines": 43,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarBridgeFinite.lean": {
+      "sha256": "ce142dc4724f1705de7bd87a7ad2b738f0a1a7a82bb98b08c71b755ff8f10673",
+      "lines": 72,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarBridgeIntegral.lean": {
+      "sha256": "fcc0fec81c042868b21b1eda86873786ebb0f500dfd939570728b80b408af3e7",
+      "lines": 59,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarBridgeJoint.lean": {
+      "sha256": "1287e0b1cb5697defc16c89314f3737beddde524db96b6367d092c38af9da958",
+      "lines": 49,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarBridgeLift.lean": {
+      "sha256": "5e8d58850340771ad6c2cfc66de97064c616ecdbbcd14f7cc56c8da9d51d4a06",
+      "lines": 64,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarBridgeLocal.lean": {
+      "sha256": "72925809dd2afa4559b16ad7f07307ac67ad1034609a59c4f35ea3cb7c8925ca",
+      "lines": 49,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarBridgeMoment.lean": {
+      "sha256": "02ddd69ab28a86c40dda96a3bddf26cdc6ba35ca339ac073b25696cfc7783f57",
+      "lines": 38,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarBridgePack.lean": {
+      "sha256": "e87578999b9ece5bb7c9e603a47e8bd680ee1b6181c7a14908df35ecfcc62488",
+      "lines": 48,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PlanarBridgePick.lean": {
+      "sha256": "73049111ead571e0a0527bd0f5c1a99c940ec8732734e4ea21a9e781aec0054a",
+      "lines": 50,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarBridgeProjection.lean": {
+      "sha256": "43c5192cc227c2ea3289fbf392ae403badb8dbd15d1a56b6d646e4d21ead12dd",
+      "lines": 48,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarBridgeRadial.lean": {
+      "sha256": "bd84d47e4a52105a33c77c3137163aa08b0153a87a05274a2882be34003fe5b5",
+      "lines": 76,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarBridgeReindex.lean": {
+      "sha256": "4fd0ebc7d0ce165f5499c313163c61c4497217a130f9dcc9e64cbe239dc26e3a",
+      "lines": 52,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarBridgeRows.lean": {
+      "sha256": "5012ff94616d4c8d6b712964be571495271055ce99f9ff524315d107ecc8841b",
+      "lines": 56,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarBridgeSeries.lean": {
+      "sha256": "96725108acd4d5e6c7c0eecb191353bfbfb66548b38137240223ee342b7b3490",
+      "lines": 85,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarBridgeShell.lean": {
+      "sha256": "bab1c28a2a54ba225e5e1466d5df2b686ad98a256775549b718e63ae4e72f170",
+      "lines": 56,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarBridgeSigned.lean": {
+      "sha256": "5a5ea7d726546f05240039f5ee5fea20894ba45f35ff9ce60c405a2f41532f69",
+      "lines": 78,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarBridgeSiteMean.lean": {
+      "sha256": "abb60c16a9788b128e90a064a5343e91d39530931531378ece3e0e0b2ea2f2eb",
+      "lines": 61,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarBridgeSiteMoment.lean": {
+      "sha256": "9747f4550e0c3b2f5d5a4c1d84eca2ef64cecb24f2b024f38dbbfc5b86fe0d32",
+      "lines": 40,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarBridgeSiteRates.lean": {
+      "sha256": "109199d26b980a01ad1e125275a06f8316f9b50608f33b2c5a184df9f634f5d5",
+      "lines": 55,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarBridgeSites.lean": {
+      "sha256": "d39229121746aefd816752bbb8acfaf7d2907266d5981da1de0771ca3e86c9b9",
+      "lines": 80,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PlanarBridgeWeighted.lean": {
+      "sha256": "d3cc0303d9361ec2467aa4e484bbbab80fc285f346d35fc951d4fa3d33df40bd",
+      "lines": 70,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarBridgeWindow.lean": {
+      "sha256": "8950054b97eff693f320cb2cb4500186734e364e00330c6217af9ab4a40d455c",
+      "lines": 53,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarBudget.lean": {
+      "sha256": "f65964f53859075e8d0e85f25d46e997ad901b208db8fd4f014d39a3f8d537c2",
+      "lines": 72,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarCandidate.lean": {
+      "sha256": "b7901ff90a0163fbb6fff4bfb6574800798b95b536f0d2bdf30e3242db0fe2da",
+      "lines": 94,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PlanarCenters.lean": {
+      "sha256": "5a25fb9b47993bb679c8d70d8696b3fd6ceda552589e0d5dfc941cf45931d202",
+      "lines": 81,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PlanarCertified.lean": {
+      "sha256": "f59b61ed2c2cfd5dbe14958087271658ce86567e7e1f26855eb9b06225c20db8",
+      "lines": 86,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PlanarChampion.lean": {
+      "sha256": "6aa3bd32f54d16b1626610c4fd09e8ac0185dac1de0e4186c06cb23f6f6c1317",
+      "lines": 103,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/PlanarChoice.lean": {
+      "sha256": "3f0f26ffe261d48879377695c81edff813c0023f1410ec6c021bb500a9de7321",
+      "lines": 51,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarCircle.lean": {
+      "sha256": "849d3a861b0d6aa2a06c25a0c5be7ba05d9d7b4eb46c2be0fdb41a97f7db13c9",
+      "lines": 83,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PlanarCollect.lean": {
+      "sha256": "1a94645ba97258a6bcb16604db48dc87d01ea6900964b524c690568c56cc0fda",
+      "lines": 44,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarConditional.lean": {
+      "sha256": "d24348462d94120fe5efe86d85198a438bf7cfa737656dec0d21038b7834d499",
+      "lines": 77,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarCount.lean": {
+      "sha256": "ce1712a86987f14c6f88b8985dcaf1da049c7928bc02f5b9d4003c1416c8dca4",
+      "lines": 68,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarCountField.lean": {
+      "sha256": "3fc9133c87af78feae2514e4c183703090239345c3ef7710217aaf387171435a",
+      "lines": 37,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarCountLocal.lean": {
+      "sha256": "c794285cb56f30342ed5e06affb537d245785805f8e725502cd790320f31abda",
+      "lines": 80,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarCountMeas.lean": {
+      "sha256": "d38d8f8e7f4de967bfe41c3ecd0dc91aba48a63d2649161a3adfeb0b8c1280ea",
+      "lines": 74,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarCountShift.lean": {
+      "sha256": "b23460041215ebce166b3cbd7efd176c5bd368fcea7279178f665b47261a4a08",
+      "lines": 48,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarCovariance.lean": {
+      "sha256": "e40ae108de1697da6b3cd88337f03c7efa8cbc080cdb3fe2fcfdecf0ce43a38e",
+      "lines": 47,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarDegree.lean": {
+      "sha256": "7dd6276e23824de4831af2b6783e51cd6a4c56846816117cf0a44614d0fab1dc",
+      "lines": 61,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarDraw.lean": {
+      "sha256": "9a2e2cf22783b28d62b42f0f8a30852be6b256cab1de7d134dd2480ee2191b50",
+      "lines": 78,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarEnergy.lean": {
+      "sha256": "4c4d137ee5492b1ada18ace45c026cadf739d389d1d4d44ad2f83f9e89d0b3ca",
+      "lines": 71,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarEquilateral.lean": {
+      "sha256": "b9081a93e7cc8fe150b49d99a72c0c9f393c649bff10a93d33c1ae903e65ba08",
+      "lines": 55,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PlanarExit.lean": {
+      "sha256": "ee78f852ee80e145726539b5db09eb0d5d3563844b3ff7dfdc3d723d02889cb9",
+      "lines": 96,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PlanarExitMass.lean": {
+      "sha256": "c4e62c6aa3a45bee5c1af30fce748127d26a482f3d80741821ac0c33fe29eba5",
+      "lines": 77,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarFailure.lean": {
+      "sha256": "84f37d7828a737e945b5b9526c5849e852f8375c9aa7833b95b6a933122e7bb9",
+      "lines": 96,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarFill.lean": {
+      "sha256": "bb8f5072f77e0f4c92165d7ee7c6b855c68bf508570876ac1da1e0c9f21d6a58",
+      "lines": 118,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Tail/PlanarFillAlgorithmMeas.lean": {
+      "sha256": "e1f7f0a3a1f2dc6976e7cfa365335c680394393b5241cd7e74615b7f2ee3c9c8",
+      "lines": 134,
+      "axiomPrints": 14
+    },
+    "Pilot/Paper1Tail/PlanarFillAlgorithmOutput.lean": {
+      "sha256": "2ac04d5e851fbd58201233ee6f4624c0f412e1150fdd0b0e61e5a31d893852ce",
+      "lines": 108,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarFillAlgorithmShift.lean": {
+      "sha256": "30a86ebea527d44f34a34e59cdf0496938ff66294c127cddd3ccc69d3a9754b7",
+      "lines": 110,
+      "axiomPrints": 13
+    },
+    "Pilot/Paper1Tail/PlanarFillArray.lean": {
+      "sha256": "08031f76b8a6f189322a08f9f196b027e1c10186d7b4c569a503a5a7c0e8985e",
+      "lines": 66,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarFillAssemble.lean": {
+      "sha256": "63428cf1d9b33ac47c199df0da89321b71322580f0adfa91600eb7fdf01b3291",
+      "lines": 84,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarFillAverage.lean": {
+      "sha256": "5e543bfe69523081ca5d8a498ef0f1ce87c1f34809ad9e4cdc31ff966fb67bf8",
+      "lines": 72,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarFillChoice.lean": {
+      "sha256": "22a97bb78441869ca59dcc8449dde7f8c01783707642ce3727bc1a323e20c3dd",
+      "lines": 106,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarFillCritical.lean": {
+      "sha256": "dac84c37ac181cf03ff1ad7b8ac9b8ff0cd6ba9cc050a1a8e63b191bfc2cfe22",
+      "lines": 76,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarFillExact.lean": {
+      "sha256": "7acdd95d892a3d453f01ab3a84e8e81b2be571fe1f0c3dbc56d9510e6817146a",
+      "lines": 57,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarFillFactor.lean": {
+      "sha256": "4073dee63c2bd66192469ec82072f1aceee2111ae9254d33b79271da17334333",
+      "lines": 83,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarFillGeometry.lean": {
+      "sha256": "abd74045abff04fbc2b519c04508725547af686cc983da9d1fcc994d193273d5",
+      "lines": 86,
+      "axiomPrints": 10
+    },
+    "Pilot/Paper1Tail/PlanarFillGraph.lean": {
+      "sha256": "587d0adcd24b1e0f6d635394701d8dd9d9700123032e3e308f007e7ef9aafe37",
+      "lines": 88,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarFillIID.lean": {
+      "sha256": "a5cd225e88526920632de3f0178981c92585b83349d325ae67ff57fc364fb989",
+      "lines": 95,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/PlanarFillKernel.lean": {
+      "sha256": "f2c9048847188d4aacf4097272224fe0d1530eeb8982f4ea1dabfc2ee7c9a42e",
+      "lines": 85,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarFillLift.lean": {
+      "sha256": "de27e0345ed780abc46c94912cfd59390b8545b5df4e3732961950eafdeb1268",
+      "lines": 54,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarFillMesh.lean": {
+      "sha256": "82e1b0618113ef7fb8d00e4481f8f9574c582553629b72fa292cebd16d668567",
+      "lines": 75,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarFillMoments.lean": {
+      "sha256": "38ce0c43f8008daf65e326b8f182d6e670d35d5b4fc1fcf980da08ee35becf81",
+      "lines": 114,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/PlanarFillProduct.lean": {
+      "sha256": "589482dffece83a358fdcd12fa285e45256d8279c2a414844f1c1c7846ce3c10",
+      "lines": 69,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarFillRadius.lean": {
+      "sha256": "1609c17458c14669180644cfeeca2f00ff4194f353efab62785c06235c926e50",
+      "lines": 49,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarFillRead.lean": {
+      "sha256": "e04da4b4cc7f58f76f06e1c6449643bcd8bda3bebc657a9325aa921505dfc7f4",
+      "lines": 94,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarFillRegion.lean": {
+      "sha256": "178373c0e2d01c426bc6bfa9d26b917c4827a636cd9da31dd0d9da29e814f34b",
+      "lines": 114,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PlanarFillRows.lean": {
+      "sha256": "b39b87c20835ca19954e55d1572d25b1a19d38f78fd8c1031cd6b3ab0a8f6050",
+      "lines": 101,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarFillStream.lean": {
+      "sha256": "3558a195bb473779e06081d539003ed89479715ad3820c906b22a1216fb8228c",
+      "lines": 81,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarFourArea.lean": {
+      "sha256": "efe0cb7c39cff9a743a68ab3d8406626fc689b5139192e426360306c64788ab6",
+      "lines": 87,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarFourEvents.lean": {
+      "sha256": "7e0812e395715b1d458e23d8b17fda06530f518477d1044dee1dad688407d43d",
+      "lines": 95,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarFourLocations.lean": {
+      "sha256": "9feb8f656097f7f92a48d06cb3f67ff0712a0cf3796429f05a0426228a93bf59",
+      "lines": 75,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarFresh.lean": {
+      "sha256": "e77c96bb36059dcc5b710d1bbe8be43a5891685770545d4d3c807c44243c8ff2",
+      "lines": 54,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarGeometric.lean": {
+      "sha256": "c83eea75a3845b74b9561a404104b6c08c81fd40d463f78830e529a6828f18f7",
+      "lines": 60,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarGeometryTail.lean": {
+      "sha256": "1334a63508062234543c917146674aca2f7541b3711a82da1a61387b0f0ba4b8",
+      "lines": 84,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarGreedy.lean": {
+      "sha256": "84764f41f5bec3ad280da3f12cab4223d4910c029bcfdab2ee2c27ae33d212ec",
+      "lines": 115,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PlanarHierarchy.lean": {
+      "sha256": "83b56e32b32b98874584b2d72483a5db5fbcf9f08eebcb8dbacde50414d82d1e",
+      "lines": 99,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PlanarJacobian.lean": {
+      "sha256": "9face1c4c3edd3da24a0a9c3e0ea830aa87054830e813e94df5b85f0903585c0",
+      "lines": 58,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarKernelCharge.lean": {
+      "sha256": "e373bb94185ec250a77413b1a642e0757f9a88f0f2ea94d87d553ff5b7cc9aab",
+      "lines": 38,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarLattice.lean": {
+      "sha256": "e8b2b5a05b23d13323b0a6f9971db0782f614082a98a6df07e841f012986f3d3",
+      "lines": 100,
+      "axiomPrints": 14
+    },
+    "Pilot/Paper1Tail/PlanarLatticeBottom.lean": {
+      "sha256": "74a1d0bb2ed3245cfbada497dadb99f78f005a13adde839137397769baf06965",
+      "lines": 72,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PlanarLatticeBounds.lean": {
+      "sha256": "69c77ac82834e9b5bf9d8b3cd62ebead8856ba0e9caf595addb9019f659c5f2b",
+      "lines": 53,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarLatticeCalibrate.lean": {
+      "sha256": "aa083e6e3d8a00848a6872dce3e25ac5fe27f53009a606132cd523bf96381a5e",
+      "lines": 70,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarLatticeCells.lean": {
+      "sha256": "4922c4f479188429ecc9c6a10b5ad6006a3c4e715cfe0a893f22329c2f5822be",
+      "lines": 57,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/PlanarLatticeChildren.lean": {
+      "sha256": "1dfc72f72d3aa698966480eb78844a7cbf49bc2aadc83f6e249ae52dd3b90f2d",
+      "lines": 77,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PlanarLatticeCoverage.lean": {
+      "sha256": "ad38cff0362e004267fa4210ba1c570ae7c5fdafb41aea4147fe6f9d0cbd85fc",
+      "lines": 43,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarLatticeData.lean": {
+      "sha256": "f50314680f673b313eefc7639af76984f4ca760216253d6b7c3d3b83f779b849",
+      "lines": 57,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarLatticeDegree.lean": {
+      "sha256": "8e81393c1677e2822ae9a8a767ffa68635bc66ad451b644b582b0aaee297536d",
+      "lines": 80,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarLatticeDistance.lean": {
+      "sha256": "00d49e7cd98ad7e54b941c4828207d6cef6a0e48ca4556e1af94292060fb240a",
+      "lines": 35,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarLatticeEncoding.lean": {
+      "sha256": "4e732c3c322e521eae88a0d4d27a8e9fcc04e2445c86d6a8b8f4b71466de588f",
+      "lines": 58,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarLatticeFeasible.lean": {
+      "sha256": "9ffa7e1e2f0373871e5e46bf8abfc91ae290096140a965e10c7b08cb42555268",
+      "lines": 60,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarLatticeGraph.lean": {
+      "sha256": "165166228be89b4dab2c9d38d4818c5e8d02700ff5c795a2c0ac0313697156ba",
+      "lines": 104,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PlanarLatticeJitter.lean": {
+      "sha256": "754ba5e8baf1d32206683e7a7d8c9c990a666f858164fc87b171e72f78eb0c6f",
+      "lines": 83,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PlanarLatticeJoint.lean": {
+      "sha256": "a9f10438952263700aa96673a832bdec80460c5101b206a31ec6b7693dfdb374",
+      "lines": 89,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarLatticeLocal.lean": {
+      "sha256": "b0eb1424f5a158b4e186cd5bd5676809efc891ab538bd98ddfa6a120cfba3e30",
+      "lines": 72,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarLatticeLottery.lean": {
+      "sha256": "3855aaff0260594ec1e4bfd64dc6c34426d830e052f5302c5aa3e483b798dad0",
+      "lines": 79,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PlanarLatticeMarks.lean": {
+      "sha256": "c41d66b2221318eeb04434bab0378f8aa2bab355bfa654611afa0ebbd4d94f38",
+      "lines": 52,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarLatticeMeas.lean": {
+      "sha256": "c3cf79731fd6d84e347f0ea2e4b32eeb1b2459198c58fb7c9e4ee69fbc8bd1b1",
+      "lines": 56,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarLatticeMesh.lean": {
+      "sha256": "e8f08ada213e65f37b6456d12ff2b62877239fe237f16cbb7c3ecc1ea6a0aeb2",
+      "lines": 83,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PlanarLatticeMoments.lean": {
+      "sha256": "6ce1656404bf11789cb3295a80fd38961ce565c60ff7986003268cd0c42c9832",
+      "lines": 47,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarLatticeNearest.lean": {
+      "sha256": "65ff69a4d79542e571ed1c3f9b30dd997d8dd8917c18936f800351f6da3d23b6",
+      "lines": 78,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarLatticePacking.lean": {
+      "sha256": "83f9efd86ed8384a588db80331814981707bba391d60cb3c934c4f9202c277d2",
+      "lines": 66,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarLatticePositions.lean": {
+      "sha256": "0a7429f0f8a3320bab4fde94c205b26faf10b501e9999e8765ebc3e0aee5d4f4",
+      "lines": 90,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarLatticeRows.lean": {
+      "sha256": "d70b384dd189dc3f0c0bc99bd058d2174e9292d6979514cf85683b07f874dac3",
+      "lines": 70,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarLatticeScene.lean": {
+      "sha256": "c8187109ae3bc7fe8b01d63294d9425360a8cf5926969e3978556d588e2b0836",
+      "lines": 40,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarLatticeSharp.lean": {
+      "sha256": "14d57cd8fd2af545a00b3a46d2be9697513507cf5db32317d1dff943bc7e5ebf",
+      "lines": 40,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/PlanarLatticeSites.lean": {
+      "sha256": "12431641ce49c28d9c1aef37b4f967c8ac4fb59fd6f3b50dd6a5faf2a230ffb8",
+      "lines": 86,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PlanarLatticeStationary.lean": {
+      "sha256": "e6d4fedf04834e1c4dece48584380e93c9b961e0c952cd00dc3380a7f49061c6",
+      "lines": 75,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarLatticeTable.lean": {
+      "sha256": "e9a74cd98dbafafb1de7e03df4864ae803095a4b2458756a9b1b0c852559653e",
+      "lines": 71,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarLatticeTargets.lean": {
+      "sha256": "0de4b40ef33db3dcd511d4623d3d259543882bfdffe0b479c6d8efa0a5c89de9",
+      "lines": 59,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarLatticeTiles.lean": {
+      "sha256": "49c7894e621342e5c8d6064c0168b1ee3acbd2622175645740046ef09fabe2c1",
+      "lines": 86,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PlanarLatticeTransfer.lean": {
+      "sha256": "e9c9b7bb85dd839693074affb427c4b56efd82dc5550c1e1dd555bd3be9d75cf",
+      "lines": 48,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarLatticeVotes.lean": {
+      "sha256": "3f8a4af8b901fd2e2a37e3d49c385a3726fcbb956779d68981ca3c16f1e5c227",
+      "lines": 84,
+      "axiomPrints": 12
+    },
+    "Pilot/Paper1Tail/PlanarLaw.lean": {
+      "sha256": "529c774daaa28b4b8a220a0708349bc126a6149139d1e57c9543522271a9ef78",
+      "lines": 61,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarLinear.lean": {
+      "sha256": "8f508266a479cde55e9bf6f0a70b86a78a06036be1b3f6cafb7a0e9951c28eff",
+      "lines": 62,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarLocal.lean": {
+      "sha256": "7fedef4a4157b888ac7d1ff0eceff8870ce7d5dbe947f41fecd6ffed648c083f",
+      "lines": 81,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarLocations.lean": {
+      "sha256": "b5813a7eb96365bacf30b21682fcb34fac80b0521c7952afd6142b474d4f6e1a",
+      "lines": 70,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarLottery.lean": {
+      "sha256": "9c932c6f4787b49370f06f68cf00a7ae5727ef38ed56b48e53c77690dabf5bb0",
+      "lines": 71,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarLower.lean": {
+      "sha256": "ad6b9bc9d29f3386fc406b710a92e2ad2f29fbdc63ff35e2c4c41eec6f986916",
+      "lines": 57,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarMeasurable.lean": {
+      "sha256": "f5a223805d1f1824533ef17b7c741f3c9d7487c72c5b7a07f1f88861353f6f55",
+      "lines": 64,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarMoments.lean": {
+      "sha256": "bffe7a2633ada21ba6a16776c10163bb4ee152e2f3ff7f4d74fdd66537a46a5b",
+      "lines": 62,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarNormalizer.lean": {
+      "sha256": "14098cfb4369fb52b799e4e5cb4facb1334dbd0ad481a4b7d1c9aa2992f827d1",
+      "lines": 48,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarOpen.lean": {
+      "sha256": "596e99a9ecfc082b8e54869aa7bc30cc229bbb54503c5f3b406430ca2367b4d0",
+      "lines": 42,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarOrder.lean": {
+      "sha256": "6b55824c0aef57c1d3069681c12cc9fba32444576f2421cca27fdbdeba5c1a10",
+      "lines": 79,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarOverlap.lean": {
+      "sha256": "69609168432a27111b86e7ecc7b2a51f7e44815eeb0b6bf8785547bce6386991",
+      "lines": 76,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PlanarPacking.lean": {
+      "sha256": "10b58a4c2c06c0a42a94b2420056506421c70f1870b93d8403c7a823552c2d54",
+      "lines": 64,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarPaths.lean": {
+      "sha256": "e1239caaeb965917d3b3024895183af621558535b1eeb8200c0330ac37e510f6",
+      "lines": 77,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarPriority.lean": {
+      "sha256": "a65d599bb40713ab581cfcd52e8d44efa8c1c2c9b8d0686a96ca0c88f7d374f1",
+      "lines": 72,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarPromotion.lean": {
+      "sha256": "46b42fc44316980227845f49ac0a5727bcdf5274e72cc7e2438a7164eda93a82",
+      "lines": 72,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarRadial.lean": {
+      "sha256": "a2f1656881237411ddeb1c9e89d1aac274eb6a64e35c1607c53a3ae68cbeeabb",
+      "lines": 71,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarRadius.lean": {
+      "sha256": "73450a54e8523d23d7886e9b4153b9e51721308261f73421609bd01c02b957e8",
+      "lines": 83,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarRandomTable.lean": {
+      "sha256": "31130a6bab17420333210d076ccc055d6623ce364a94ca47eb3318cac67311eb",
+      "lines": 90,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarReadAlgorithm.lean": {
+      "sha256": "b5d302e58b7c34b1f731235a97754f5866fc58cf53857cdd6656c37b2cae97d9",
+      "lines": 68,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarReadCone.lean": {
+      "sha256": "7b54d9bee962d09c7e5f2c0516ab8d28088cd78bd3bfa2f49d4f08055a49c4ea",
+      "lines": 78,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarReadEvent.lean": {
+      "sha256": "54ee4ce55d72c9b140364d07b82482895d4fde511a0b4bc01ec1dc1d7396f9d9",
+      "lines": 87,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/PlanarReadLocal.lean": {
+      "sha256": "7ae3362b4621dcddfeb93f01a2c03edbd80256145bdf502eae5fcf5ba2866254",
+      "lines": 96,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/PlanarReadMoments.lean": {
+      "sha256": "91be5cd200b38b62e1a422d61084efef3d64ae4b4458bb3bfb025a11955e00f6",
+      "lines": 82,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarReadRigidity.lean": {
+      "sha256": "10cb64a4bac9e744da9b3cc69c4e22770bbc1ed6415ba7f6cae66badc763886c",
+      "lines": 42,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarReadSource.lean": {
+      "sha256": "e255669e76c412019983f1c2ea34151fea0ede35b61d89e408e7ae971f21e2c4",
+      "lines": 94,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/PlanarReadTail.lean": {
+      "sha256": "4d0432c88e4f036e1bd7094263ab163d13f610b2452a36c4ba733ce178e51e07",
+      "lines": 73,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/PlanarRecipient.lean": {
+      "sha256": "37ba70e930611db75399f405e66b22af6e1dcf6083e222fdb76be64318cda617",
+      "lines": 82,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarRotation.lean": {
+      "sha256": "9be15c9f676b9dd7cc7f94e24192a1d8c63e4f7d3d0613e1dea14d58588c1419",
+      "lines": 81,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/PlanarRound.lean": {
+      "sha256": "9147b2e61ebda28f712a6d89cb34cfd8fd7a3681457453cdd52454ea928595fc",
+      "lines": 55,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarRow.lean": {
+      "sha256": "f5047a9f809fdd9340b9d979fbc247ae418bda520d30cc7c7a772c8d9f6c5174",
+      "lines": 52,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/PlanarScan.lean": {
+      "sha256": "ea57a441a0e1a85065936f28594661a7bf5085cfa312402004768f7388e7617f",
+      "lines": 66,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarSigns.lean": {
+      "sha256": "c6e75a80ecf95a4b2982fce41f66c4071563ea4dbec1104a89d548df517c9f94",
+      "lines": 71,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarSlotRadius.lean": {
+      "sha256": "e4bcd1ab3a691e723f9246c5753f847050c943d207b371babe67653f896fd520",
+      "lines": 89,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarSlots.lean": {
+      "sha256": "36b10f2dc79d02613e36adbbcc33600e3b5ae2c7e148461ecc1772f7263cd7f7",
+      "lines": 77,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarSpinIntegral.lean": {
+      "sha256": "20f09ad1889b3718c70b8bfd0504be865d717ef870cf68c16dd3417964fa2adf",
+      "lines": 63,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarStage.lean": {
+      "sha256": "594ff2dc88336e5f6ae03894f3004913e3b0e93e56dddd510441752cdb7dec2c",
+      "lines": 67,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarTable.lean": {
+      "sha256": "a51c752c4be3875c7162af7ffaa4174d5bbdeb60d990c794b049b6a9a17918cf",
+      "lines": 57,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarTableLocal.lean": {
+      "sha256": "3ad0c3902e1d30b1e73cec38ec47906d23c3cbec48052444e0fef7afbea84eff",
+      "lines": 74,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PlanarTableLocalWeights.lean": {
+      "sha256": "2869818a6739055f1f155d0d78690979d2a914f34b6a0f8a1b55e0c7b2e24aaf",
+      "lines": 59,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarTermination.lean": {
+      "sha256": "92ec50958f97709023ca25f9c3ab9bbde7585d8929e3d3b19aeec6da10032315",
+      "lines": 47,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/PlanarTriangle.lean": {
+      "sha256": "9b2cfb2d364b4498ee711a05e4b9278e68d50662ecabe0246e64d78f7cb5037c",
+      "lines": 71,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarVoteLocal.lean": {
+      "sha256": "d7b771d20ac614255fc614f4ed7676d0c297a58d5672ca88cd463095889f95c3",
+      "lines": 49,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/PlanarWeights.lean": {
+      "sha256": "d97dbc3ffb0f60e44c810f3a971c96c7699a17fb3b4546c983fc1080d96887ae",
+      "lines": 71,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/PlanarWindows.lean": {
+      "sha256": "4fd2207ebb49b0e7359c9a0dc0e322698bf4c869b73baf0e78f4e1885ab5eaec",
+      "lines": 104,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/PolarDensity.lean": {
+      "sha256": "ebbf7fc4a32bcf085a6c3011943424d5d5c20b381a01e4e099fa11f3ce20cfd9",
+      "lines": 100,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetActive.lean": {
+      "sha256": "70ba2082e91393c82f1bfe246fbbd7e984dd932dd90d9309423b6914bee4d1d4",
+      "lines": 92,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/QuartetAllocation.lean": {
+      "sha256": "f815a4e94e7b4d33e7374cc3d84ec986c2df295925de449a789070bd5185c585",
+      "lines": 61,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetAllocationRead.lean": {
+      "sha256": "80ee1b6e4d2397deb2e4b2c47a336e2e53c6d8422b94124c6646851172858197",
+      "lines": 81,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetBalance.lean": {
+      "sha256": "28004149ac96a848b50d8fc15ba0bd9de7045a5a6bdcfda6ddc7c8991de831b0",
+      "lines": 66,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetBaseLaw.lean": {
+      "sha256": "3f57ab82855237a60ec92b9ca4c10bb08dac914f723b870e04fb3024c4d3e28d",
+      "lines": 49,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetBudget.lean": {
+      "sha256": "724ad7f53fe8e4a9067c4e321b77b39fd002054750bddeed1226053446dae4a4",
+      "lines": 91,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetCalibrate.lean": {
+      "sha256": "57ad7c6c0f86da0ce69000eb1f4ec0675f8b1a4cb23ae95b1d8c22110ed0d6de",
+      "lines": 37,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/QuartetCoefficient.lean": {
+      "sha256": "9257bd005c5218b8bc695baf88b455ec7f36b3fc9e5376af88a8874ba7829a91",
+      "lines": 64,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/QuartetConflict.lean": {
+      "sha256": "c2790c46f8ed1de92428a84b2f408fa26b6b5589a81c76c54e8f3cf941f253e3",
+      "lines": 61,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetDecay.lean": {
+      "sha256": "2790ef7b65356eea41890c6ba61a27f801ead5af83bf6b9b99291ca26259b78f",
+      "lines": 79,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/QuartetDecide.lean": {
+      "sha256": "0de1294cc97044dd586ca79e417d0cfb30fb8b283f4d379ff69a7f62418132dc",
+      "lines": 80,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetDetermination.lean": {
+      "sha256": "07e85028ffee05561742eb3d692ff2cd3d8b1dd10e270d4f6bcef879ca56fc7a",
+      "lines": 50,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetEdges.lean": {
+      "sha256": "8a36bd3c8c42fca5383fd1c079ae7b44c9ff6e17c4cd0b3cc5894421e8d94c39",
+      "lines": 85,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/QuartetEligibility.lean": {
+      "sha256": "25751fd50091ef600a3e354869a721652d6e158fbc7a40ae339f3bc4ee9779af",
+      "lines": 52,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetEvents.lean": {
+      "sha256": "d99382ad77b0a03522d96164685e112e3a86118a48a488f8f0ae014bc9062c93",
+      "lines": 70,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetFootprint.lean": {
+      "sha256": "3800cef14324343b3c0aab02ee5b5f29d29be8078c215301ba760e0e5db2a8a2",
+      "lines": 53,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetGroup.lean": {
+      "sha256": "f5167f6aa0cb3bad220ac5064a7b31e89726297233d0b062c46f6817121f20a3",
+      "lines": 62,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetIdentify.lean": {
+      "sha256": "86add1be8b90c3d785042653cb9784f1483460fb35496cfa0344c7f66beb1b82",
+      "lines": 54,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetIdle.lean": {
+      "sha256": "d11945977970c0c6290b5e1e10eebf3940a3f2c8b0e614d3ac5dc6432d36dbfd",
+      "lines": 50,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetIndependence.lean": {
+      "sha256": "fb73a06a110d3e1ea47c6af31e92ed35ea78f4ae78be2b7fd59d41cadfdbfe1c",
+      "lines": 75,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetIntensity.lean": {
+      "sha256": "c4fc5d8554ac09f9e4b7ead693ab8dd18eaf584c218c151f811d1759407b59df",
+      "lines": 78,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetIntervals.lean": {
+      "sha256": "0e40d80dc1831ebfbf9e5a2a1d2e58bf77d58f9d3ce54f4c6edc3286e284109d",
+      "lines": 72,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/QuartetIsolation.lean": {
+      "sha256": "9c8f732ead27f65e89a17c528ff74d3be383d8fb3246979b541cb5c65b4abef8",
+      "lines": 83,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/QuartetJointRead.lean": {
+      "sha256": "45b52e0ceeaaf8bb6b4e9e8486debcf752564e6b164fbf7e07ce88d364bb1363",
+      "lines": 72,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetJointWindow.lean": {
+      "sha256": "495cfdea99647011942992c25eee2d3c5133ad4141a875788283aeb052e0e40c",
+      "lines": 57,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/QuartetLabel.lean": {
+      "sha256": "0f77f6395fdbea8d411a0b45c6d9c19451ad3d96efc5c5f36e8aa7c75b9ef83e",
+      "lines": 61,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetLocal.lean": {
+      "sha256": "2d69d3e981c59c9b1eef7dbe5f4c35da09e0fae647f9dca420e52a1293820579",
+      "lines": 77,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetLocator.lean": {
+      "sha256": "e19ed924724ecb046c09c7d264fe7e22ea6eade33cd8fce9105039dce04e7f7d",
+      "lines": 78,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetLongMembers.lean": {
+      "sha256": "b17083778e75659b45d8cf509c4a207374113030d7f28b38e1be2e715e4ce210",
+      "lines": 79,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetMass.lean": {
+      "sha256": "dc9d8472520cdd5720510fb6418e2b41864495d514f00005a6a9235cca473a51",
+      "lines": 68,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetMeasurable.lean": {
+      "sha256": "30aa3254cae56ed7380d65116e4308fbb28c902f69e7fc60643fde5c793f9742",
+      "lines": 44,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetMembership.lean": {
+      "sha256": "082d26d87ad89b250ff8cc1dfebcbe9c953937657a3daed46dcb9cee3d55b6a4",
+      "lines": 77,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetMerge.lean": {
+      "sha256": "ef917202027535d49f6dfb763d5cf47fbbcdfe06a4e57ff0f7233c2fb2a8a3bf",
+      "lines": 80,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetMergeBalance.lean": {
+      "sha256": "b2736f671e3729424ec29aea2d7b429945cd30810d8b7b24d42eb1cd058bfea7",
+      "lines": 65,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/QuartetMergeIntegral.lean": {
+      "sha256": "584fa7258bf67409f6104a5a908cd374d08ddaaa0d36b6e1e0e1fff5ac045c91",
+      "lines": 38,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/QuartetMergeKernel.lean": {
+      "sha256": "6055501e67f25b9a630d4642700fa6f378d7340535b48a40bfb8ecbb9e4fd84e",
+      "lines": 40,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/QuartetMergePair.lean": {
+      "sha256": "51f2cbfde8ab762c023ce671bf56e14720395ae0ee4e347005c38476fd91478e",
+      "lines": 53,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/QuartetMesh.lean": {
+      "sha256": "897c53845522ed684ae04307d0e6bfe55a7aebb515ed5e054d148598f7b92788",
+      "lines": 100,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/QuartetObserve.lean": {
+      "sha256": "cd5374e54ec0da0352ebe0675a5b5aaf350062af6631447459782361ebebed68",
+      "lines": 54,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetOccurs.lean": {
+      "sha256": "33e47df79ea64eedf32ff4a36259466d109065731e384a1bed35f97cff6e4300",
+      "lines": 63,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetOrigin.lean": {
+      "sha256": "0418234e21c9a2d2d80c130fc20288d81efe5c087d1e858c2dd3589d83b4c9cc",
+      "lines": 75,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetPacking.lean": {
+      "sha256": "424521b607046b59fbcd934d53a5778ad688a7b3b2f708757c21ab2c79ec05db",
+      "lines": 67,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetPairing.lean": {
+      "sha256": "a77c59a69a4186c2f49524a078d16643223fb4b680af104c5dc36275454c7404",
+      "lines": 82,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetParameters.lean": {
+      "sha256": "046dcb09a0cd8f6636e5c399c9a82f015b45d8775c8216d6520d45b3bb05ace7",
+      "lines": 37,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/QuartetPartner.lean": {
+      "sha256": "60f96e6b606bca551f28e6c43188175d8b2709b5f03ddf44efdeb950f796cced",
+      "lines": 72,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetPattern.lean": {
+      "sha256": "6513313df2e5f478a0909d7cf305a219ee6d6d691191978d26fbe74f883fdc7b",
+      "lines": 64,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetRadius.lean": {
+      "sha256": "ac8fef615ce1753641db72649c8a4c350a3a25558a6ea70661cd4dc17a1052d6",
+      "lines": 95,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/QuartetRates.lean": {
+      "sha256": "9b8e0ce595791608c26489b1fee0000dccc8fec3ab4cdae2cc7a78d28d6ef065",
+      "lines": 73,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/QuartetRead.lean": {
+      "sha256": "b54c6592001349764ae97efab33f25a9ccda5130a2109a47add1f1e044d401bf",
+      "lines": 63,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetRealize.lean": {
+      "sha256": "c99dbdef2f1c9cc2416bd8ee40a21cb42283525d1d142a2a303034fec4aa14a0",
+      "lines": 54,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/QuartetRequest.lean": {
+      "sha256": "6c29b6236dedee030f23be0900673b316dc3dfd25b83df7fbce412d12128c1e4",
+      "lines": 50,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetReserve.lean": {
+      "sha256": "63b8e01c1d4f298536d6574beafe7c35b1240a41e2e264479bf2953ce09ae1d4",
+      "lines": 99,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/QuartetRoot.lean": {
+      "sha256": "60a431aa9ae1f87651524660545cf3366aa2b42d9ba053d5853c735f2e421b1f",
+      "lines": 77,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/QuartetRootUnique.lean": {
+      "sha256": "718073996319ed2a54d06fea771815f1b6c64f8d0bf4801354391adeb4d5d28e",
+      "lines": 63,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetRoute.lean": {
+      "sha256": "84c96a7deaafc5c78ad71e18819898f0a3087e59dd5bae95a566c4f1c7713e85",
+      "lines": 55,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetRows.lean": {
+      "sha256": "71510ea98eb8919712a4a585c4fc4000b01d080badbfce279a897d2c7c36c2b9",
+      "lines": 72,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/QuartetSelect.lean": {
+      "sha256": "536496beb7e0ff7a249e70e170353a6f5f6236285c8311e633404b8946cfd77a",
+      "lines": 61,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetSeparation.lean": {
+      "sha256": "04851ef82b2b6aa19f41c40c68f644975a19016c10e5e811422e4a175463d3d4",
+      "lines": 55,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetShape.lean": {
+      "sha256": "0578fb4c1b5596810e5cf164629f599c3e35d1a980740e344516eb9f59772b95",
+      "lines": 53,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/QuartetSharp.lean": {
+      "sha256": "0ad5f98a0110ffb739fadce8f8d3c4794f25a4aab0d46fcd5a9d14ca0d8a2462",
+      "lines": 56,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetShell.lean": {
+      "sha256": "23f98fc9f945ab534a8a568942a28c5614f321aab7fcdf02fee28c3f2f06636c",
+      "lines": 73,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/QuartetShift.lean": {
+      "sha256": "aaee59ba0b826c57bae12e1e4265022ede1c560d3909eed31d60b99c8d603e71",
+      "lines": 56,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetShortMembers.lean": {
+      "sha256": "e572a853e64de27ee3f17bf9a8b9ea70f21be24d81d77b17404775d4d4e90baa",
+      "lines": 63,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetSpin.lean": {
+      "sha256": "07e8ea60a616fa1dbf2f264343cae56892a0c6c7f01139bc58eec8260efb8d58",
+      "lines": 86,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/QuartetSpinAction.lean": {
+      "sha256": "233a502e1e71ceed0895455b9376fb6eaecc845381a1778649d417b6b711d33c",
+      "lines": 54,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetSpinBalance.lean": {
+      "sha256": "3b4b8d18f0409a54f6ff7b6b1fd857e96fb70fb0f8166fd85b919d30f17ea713",
+      "lines": 70,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetSpinCertificate.lean": {
+      "sha256": "c5cd2d5a2b88616717ca6a5efdf6300834f8a2b6abfc7316d8d84c5922a49e34",
+      "lines": 74,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetSpinCorrelation.lean": {
+      "sha256": "8c33e0e4935d16c4a4f16b56ca23c547a93a283c1dd195ead3fcfd34b4122d4c",
+      "lines": 125,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/QuartetSpinDifference.lean": {
+      "sha256": "9d285952eb39824fe3f3a92d011faa8c83d4c8c88178909f2ab32473435bbedc",
+      "lines": 63,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/QuartetSpinFactor.lean": {
+      "sha256": "603cbd5f0e89b2734cd727c61faa06e415f3370dc5cee303c65e6eb6c60985b0",
+      "lines": 65,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetSpinFiber.lean": {
+      "sha256": "2b3c17292f3afe83375c7663d8f81dc9b40417896ddd3fb5261b9223c7b6b15a",
+      "lines": 83,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetSpinInput.lean": {
+      "sha256": "b3c04cd1261ab2966558c21a71e02cacaf4171915ff1a423e191b95ea043b0fb",
+      "lines": 82,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/QuartetSpinIntensity.lean": {
+      "sha256": "10a05fbc180fc0c68b0d9faf6127e55452870f90fadc839e603a944bfc866111",
+      "lines": 123,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetSpinJoint.lean": {
+      "sha256": "6773b01f3bae348c77f55468562b01b99ef58cd1bed365a863e0012327266ec1",
+      "lines": 85,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/QuartetSpinLong.lean": {
+      "sha256": "c6097c282840795e0eaa90f20e0dc355788d19058454ad73318c4f1367158c51",
+      "lines": 91,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetSpinMoments.lean": {
+      "sha256": "f9f4829f920465dd48db720be0b1141e1f7dab1559b75249020ce6f7fa3a28ce",
+      "lines": 103,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/QuartetSpinPaid.lean": {
+      "sha256": "109301f9b6b3b2120fb0c13520ba15c1f62aa2d1bdf84b8955527df0b2d04448",
+      "lines": 94,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/QuartetSpinRealization.lean": {
+      "sha256": "94bfa8c5cbe3d126adbc56325bfed8d789fd809ddb6ad32fbcc2b68c48a90af5",
+      "lines": 54,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/QuartetSpinTarget.lean": {
+      "sha256": "9dd676b0ac5b147b80a5b45d2b64cf45d06279688c929c64c2e1ba72f6380916",
+      "lines": 95,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetSquare.lean": {
+      "sha256": "78ea00eebb77d2ba576fccd185a9f4f23bef7e1bae0b431819c7e96bd1eee49f",
+      "lines": 60,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/QuartetStage.lean": {
+      "sha256": "69086009d20ff0bfe5a9897ed6bc267110c6d86af299550d36b1828af5199c04",
+      "lines": 92,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/QuartetSurplus.lean": {
+      "sha256": "5c806d67938fc93b0d91b802fc78815f827bc0eb7df2244f5504beaf9a5c4b4f",
+      "lines": 49,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetSurvival.lean": {
+      "sha256": "fc47c7f4e884528bff141ce600dee4b92bbe2df13c676d11f9db7388cb222ba7",
+      "lines": 82,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetSwitchBalance.lean": {
+      "sha256": "72b48e0c7bdd99ff7c09bd5fe3e1481cc8cc2c9d926734e555533f1b40e24ffc",
+      "lines": 70,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetSwitchBaseline.lean": {
+      "sha256": "44598d875192ac72418bc4d713c8df5f3396d846030a437d63711e20bf2073e5",
+      "lines": 46,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetSwitchCertificate.lean": {
+      "sha256": "449a8616950dc8740b39c5af4600f1e5e8a9465d111fd277ad6d0262191a4051",
+      "lines": 81,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/QuartetSwitchClasses.lean": {
+      "sha256": "d3130099cbaf4ac0ffe6768de4344aaa19df592df59bcde24cd49616f1b7fb91",
+      "lines": 129,
+      "axiomPrints": 14
+    },
+    "Pilot/Paper1Tail/QuartetSwitchCoefficients.lean": {
+      "sha256": "9fb9138811dfbe8102911f0ff15b94737445b3ded18c6ad680e98d314b0b2835",
+      "lines": 62,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetSwitchCovariance.lean": {
+      "sha256": "e3bfbf4ff4591d59830676a84d695890629c552c838f87bc191259340227b0af",
+      "lines": 53,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/QuartetSwitchCylinder.lean": {
+      "sha256": "18fb6f5f91df5f9a41984e8262ef383bef9e01356929cb66d143036e325c413e",
+      "lines": 84,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/QuartetSwitchDirections.lean": {
+      "sha256": "e6ac029b98a6f45cd1a859dade78f4bc8d485ebc75e3af09da2fedb04362970d",
+      "lines": 62,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetSwitchEdges.lean": {
+      "sha256": "b32e12effe07c735c682b1d0b9d033095e90f5f0259b421a5a6b008117ef188e",
+      "lines": 76,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetSwitchEnlarge.lean": {
+      "sha256": "1b0a5615d4ce25c6fb9a3b1fae75827ca2393f3b1000938a53ec170b14ef4ef8",
+      "lines": 70,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetSwitchForce.lean": {
+      "sha256": "623e08881c85976a3d829e65d008aba550358c381db6f65f0e835f58c22b57a4",
+      "lines": 76,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetSwitchGeometry.lean": {
+      "sha256": "f49e5de969df17338dc466f7339c8924daa2efeb53cc122766b536f91bf02604",
+      "lines": 82,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/QuartetSwitchIID.lean": {
+      "sha256": "62d3aac3bbdea6891c5fe3574e22f21a2a27ae0f2366b0364850fba2a4d8bf5f",
+      "lines": 56,
+      "axiomPrints": 7
+    },
+    "Pilot/Paper1Tail/QuartetSwitchIntegral.lean": {
+      "sha256": "ab74ff661851f230b1d04cd744892f470b4f402386d0e21fd54e091f70fd8c78",
+      "lines": 44,
+      "axiomPrints": 2
+    },
+    "Pilot/Paper1Tail/QuartetSwitchKey.lean": {
+      "sha256": "7669efc4a23f31b2c237eb6fc26974c905aba7e744c5f3d5b73ceb6c4eb9dad5",
+      "lines": 123,
+      "axiomPrints": 13
+    },
+    "Pilot/Paper1Tail/QuartetSwitchLaw.lean": {
+      "sha256": "a38ee69928f87a70b1daf06abba7100bdd3bc0c3cf54ea7407c9fa4310245239",
+      "lines": 105,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper1Tail/QuartetSwitchLocal.lean": {
+      "sha256": "f2c63e69257170f44a538ce666abac9a24a68fcd4bfae06328fec7367da59d97",
+      "lines": 87,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/QuartetSwitchMatching.lean": {
+      "sha256": "ec472a2f011698c8925ce0dd74745558008ff089895be0bba8b3bbdf6d4e1c53",
+      "lines": 107,
+      "axiomPrints": 12
+    },
+    "Pilot/Paper1Tail/QuartetSwitchOpen.lean": {
+      "sha256": "09510b73286837b0380b42146ad0c54a1b7ab69382fa8049eeec84e4ed6c38ac",
+      "lines": 80,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetSwitchProfile.lean": {
+      "sha256": "d663ffafc8415b7a8ab90fbd80d4ee26eeeed814ce48b8ccc805c8e46575e10f",
+      "lines": 76,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetSwitchRates.lean": {
+      "sha256": "92f268ed69f93eba038ea0ff896b3fb0dedf06c41b93427cecbc5fa1c3691465",
+      "lines": 86,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetSwitchRead.lean": {
+      "sha256": "315cc2dc2b9f5f8e573d86a030bb062206c9abe83ba3ead705dfb88a68832663",
+      "lines": 110,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/QuartetSwitchRepresentatives.lean": {
+      "sha256": "dcae1c6bd34dfef53a563198d206e651060dc07fdd5273162c86afc311eb99a0",
+      "lines": 53,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/QuartetSwitchSharp.lean": {
+      "sha256": "4008ea884f3a0ce76a3c26bbabd6cf6e142a3798a9036b36ddf56615736be7e3",
+      "lines": 35,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/QuartetSwitchSilent.lean": {
+      "sha256": "344514382a3c2c153b2213aa574c6a9b2092a00d505429f70639acd448d452c5",
+      "lines": 56,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetSwitchSimplex.lean": {
+      "sha256": "735ccb63952e237e7e5c270b3406df5e12c924a277cc2e54d8ebed46bf6c9a82",
+      "lines": 98,
+      "axiomPrints": 6
+    },
+    "Pilot/Paper1Tail/QuartetSwitchSimplexLaw.lean": {
+      "sha256": "91abe871210ba0c622112a98e71ebd1744a1c769f3c390c475b14f19e03b5ce4",
+      "lines": 75,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetSwitchTouch.lean": {
+      "sha256": "b28928c9df685f3431d8634c58cec44733f5713445c26b4e9a223d71b9dbc7ac",
+      "lines": 88,
+      "axiomPrints": 9
+    },
+    "Pilot/Paper1Tail/QuartetSwitchVertices.lean": {
+      "sha256": "d347d47f2f715a9227a8b12450514b4c1eba1248ef52a622b135723cfc930204",
+      "lines": 69,
+      "axiomPrints": 8
+    },
+    "Pilot/Paper1Tail/QuartetTailRealization.lean": {
+      "sha256": "a86179898f66a808529d08c09b41f1c32507a0a8a540b44d31595c2d25ae53e1",
+      "lines": 61,
+      "axiomPrints": 1
+    },
+    "Pilot/Paper1Tail/QuartetThinning.lean": {
+      "sha256": "d07194d852fb7e9f6e1c01a40c9c9646ff30f5d9bd018a40d83c666a8ba17d54",
+      "lines": 45,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetTicketAt.lean": {
+      "sha256": "2d763af5adfc64099f4a4de7cbc2291117d6781b06852f2fc779c986b71b704c",
+      "lines": 71,
+      "axiomPrints": 4
+    },
+    "Pilot/Paper1Tail/QuartetTile.lean": {
+      "sha256": "f3b82b329c74c019cb68c568c7c229ad32ddb32030cea2b872b9faad734979e3",
+      "lines": 52,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper1Tail/QuartetTranslate.lean": {
+      "sha256": "347ff3dfb5ec8941d84e8b924e3b7a320733b3aeadd04d2b68a537a47cc6d97b",
+      "lines": 39,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/QuartetWindow.lean": {
+      "sha256": "b9fd38ee1a180bc0374d61c25d286c70f3f44189378193dbb3a955db3ff807e0",
+      "lines": 55,
+      "axiomPrints": 3
+    },
+    "Pilot/Paper1Tail/RealRounding.lean": {
+      "sha256": "0c49d6d29b6e147994274a6debfeff52c06d9843c49a1b47d9c2b1972ba00108",
+      "lines": 104,
+      "axiomPrints": 5
+    },
+    "Pilot/Paper3Full/PoissonDiffuse.lean": {
+      "sha256": "d629385a18719e8b2902e946507254289742752f65e8183e397c0b95fa2c1d8b",
+      "lines": 134,
+      "axiomPrints": 11
+    },
+    "Pilot/Paper3Full/PoissonRefresh.lean": {
+      "sha256": "c7c5d9f66afa28a6f0e32ea988fe602800aa9453ef9642dca619dcaa71763c58",
+      "lines": 74,
+      "axiomPrints": 3
+    }
+  }
+}

@@ -1,23 +1,26 @@
 # Sharp Coding-Radius Exponents, Finite-Support Hyperuniformity, and ℓ¹-Closure for Finitary Factors of i.i.d.
 
-**Preprint and verification code, v1.0.0**  ·  [Read the PDF](paper/main.pdf)  ·  [LaTeX](paper/main.tex)  ·  [References](paper/refs.bib)
+**Preprint revision · December 2026**
 
-How far must a coding rule read into independent randomness to generate one bit of a hyperuniform lattice field? The paper derives a representation-wise lower bound and constructs examples attaining the critical tail even when all sufficiently distant pairs have zero covariance.
+[Read the PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [References](paper/refs.bib) · [Formal proofs](formalization/README.md)
 
-| Result | Statement and scope |
+Every finitary coding of a hyperuniform binary factor of i.i.d. on $\mathbb Z^d$ has infinite $d$th coding-radius moment. Finitary factors attain the critical tail $O(t^{-d})$ at every real density in $(0,1)$. Their covariance can have finite support at all planar densities and at half filling in $d\ge3$.
+
+| Result | Statement |
 | --- | --- |
-| Theorem 1 | Vanishing lower variance per unit volume in any dimension forces divergence of the weighted optimal local prediction error series. Every finitary representation has infinite dth radius moment. The infimum of variance per unit volume for radius-r block factors is of order (1+r)⁻ᵈ. |
-| Theorem 2 | Tail O(t⁻ᵈ) at all real densities with summable covariance. With **finite covariance support**, the same tail holds at every density for d = 2, and at half filling for d ≥ 3, including a relatively open set on enlarged supports. |
-| Theorem 3 | At each real density in (0,1) for d ≥ 2, masked flows give finitary fields with nonpositive off-diagonal covariances of finite support. Equation (1.1) bounds the absolute-sum approximation error for every summable realizable hyperuniform covariance at the same density. |
-| Theorem 4 | The inverse-filter variance is at least v/m, with an explicit positive gap under ergodicity of the mth power. Equality forces a cyclic factor. Mixed-sign limits can lose every mixing realization, including at irrational density. A rational-density segment exhibits the transition at fixed support and signs near one endpoint. |
+| Theorem 1 | Vanishing lower variance per site forces divergence of the weighted optimal local prediction error series. At fixed density the infimum of variance per site over radius-$r$ block factors has order $(1+r)^{-d}$. |
+| Theorem 2 | One field realizes both the critical radius tail and the absolute covariance tail in every dimension. The finite-support planar moments imply number rigidity for every stationary realization. At half filling in $d\ge3$, the construction realizes relatively open sets of covariances on finite symmetric enlargements. |
+| Theorem 3 | At every real density in $d\ge2$, finitely supported covariances of hyperuniform finitary factors are dense in all summable realizable hyperuniform covariances in $\ell^1$ at the same density. The approximation has an explicit error bound. |
+| Theorem 4 | The inverse-filter variance is at least $v/m$, with a positive gap under ergodicity of the $m$th power. Equality forces a cyclic factor. At rational densities a segment has finitary realizations precisely away from its cyclic endpoint, with fixed signs and support near that endpoint. |
+| Box-law proposition | The displacement covariances of fixed-cardinality box laws have an explicit affine hull. Full-support laws characterize relative interior and admit finitary covariance realizations. |
 
-The input can contain a sequence of independent uniforms at each site. Radius measures spatial range. A finite covariance support bound does not imply finite dependence. The critical exponent is attained for the examples above, with no assertion that every prescribed kernel admits such a coding. Exact real parameters in the existence proofs may be noncomputable.
+## Formal proofs
 
-> **AI-assisted research disclosure.** Under the author's direction, large language model agents were used extensively for mathematical exploration, proof drafting, literature auditing, and generation of Lean 4 and Python verification code. Lean 4.19.0 checks the finite algebraic and combinatorial certificates identified in the verification table. Most of the proofs, including all analytic and infinite-volume arguments, remain pen-and-paper proofs. The author welcomes independent expert scrutiny and feedback.
+The [Lean 4.19.0 / Mathlib4 v4.19.0 project](formalization/README.md) contains the declarations for all four theorems and the box-law proposition, with their transitive source dependencies. The proof index links the statements to their Lean definitions and records source hashes and axiom dependencies.
 
-## Reproduction
+## Reproduction of the finite checks
 
-Use Python 3.10 or later with assertions enabled and Lean 4.19.0. Place the matching `lean` and `lake` executables on PATH. All checks use only the Python standard library and Lean's bundled libraries. From the extracted root on Windows, run
+Use Python 3.10 or later with assertions enabled and Lean 4.19.0. Place the matching `lean` and `lake` executables on PATH. The finite checks use only the Python standard library and Lean's bundled libraries. From the extracted root on Windows, run
 
 ```powershell
 py -X utf8 verify.py
@@ -27,20 +30,9 @@ On Linux or macOS use `python3 -X utf8 verify.py`. The command builds fresh copi
 
 To rebuild the PDF as well, put Tectonic on PATH and run `py -X utf8 verify.py --pdf`. Use `--paper-only --pdf` to rebuild just the paper. Tectonic includes BibTeX and needs a populated TeX bundle cache or network access on its first run. The supplied [bibliography style](paper/compact.bst) is local. With a cached bundle the paper can also be compiled in `paper/` by `tectonic -C --untrusted main.tex`. On Overleaf upload `main.tex`, `refs.bib` and `compact.bst` together and set XeLaTeX as the engine. For a local TeX distribution run XeLaTeX, BibTeX on `main`, then XeLaTeX twice.
 
-## Verification scope
-
-| Lean modules under [lean/TwoPoint](lean/TwoPoint) | Machine-checked finite statements | Mathematical proof in the preprint |
-| --- | --- | --- |
-| Law, Block | Integer-weighted finite distributions and binary moments | Infinite field and conditional probability arguments |
-| CriticalB | Count quantization, rectangular mixed differences and rational pivotal steps | Resampling, local prediction, martingale and tail arguments |
-| QuartetB | Signed energy, finite output moments and cancellation given suitable intensities | Packing, dominance of prescribed intensities and spatial tail bounds |
-| B2Endpoint | Cleared-denominator formulas for variance calibration, barycentric cancellation and representative sampling | Continuous integrals, random geometry, exact planar covariance and reading cost |
-| FluxB1 | Divergence and curl, finite masks, count covariance and correction inequalities | Extinction, Haar masks, real densities, limits in absolute sum |
-| ResidueB1 | Cost of residues, integer lattice constraints and box correction algebra | Spectral inversion, ergodicity, equality classification and full box construction |
-
-The 131 checked theorems include finite-law prerequisites. The full four theorems are proved on paper. The [Python scripts](scripts) test finite instances and exact identities. They do not simulate the infinite constructions. The square-root example checks integrality and addition using integer square roots and discrete face data.
-
 ## Citation and licensing
+
+The citation file and tag below identify the prior v1.0.0 release. Cite the repository and the revision commit when referring to this draft.
 
 > foundanotusedname (2026). *Sharp Coding-Radius Exponents, Finite-Support Hyperuniformity, and ℓ¹-Closure for Finitary Factors of i.i.d.*. Preprint and verification code, [version 1.0.0](https://github.com/foundanotusedname/paper1-hyperuniform-ffiid/releases/tag/v1.0.0).
 
