@@ -4,7 +4,7 @@
 
 The shared Two-Point Realizability repository hosts the maintained manuscript and Lean project. This repository archives individual releases for the paper's Zenodo record.
 
-[Maintained paper](https://github.com/foundanotusedname/two-point-realizability/tree/main/papers/hyperuniform-ffiid) · [Versioned source](https://github.com/foundanotusedname/two-point-realizability/tree/v2.0.0/papers/hyperuniform-ffiid) · [Zenodo versions](https://doi.org/10.5281/zenodo.25257389)
+[Maintained paper](https://github.com/foundanotusedname/two-point-realizability/tree/main/papers/hyperuniform-ffiid) · [Versioned source](https://github.com/foundanotusedname/two-point-realizability/tree/v2.0.0/papers/hyperuniform-ffiid) · [v2.0.0 DOI](https://doi.org/10.5281/zenodo.25334365) · [Zenodo versions](https://doi.org/10.5281/zenodo.25257389)
 
 [Read the PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [References](paper/refs.bib) · [Formal proofs](formalization/README.md)
 
