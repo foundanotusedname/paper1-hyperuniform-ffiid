@@ -1,6 +1,10 @@
 # Sharp Coding-Radius Exponents, Finite-Support Hyperuniformity, and ℓ¹-Closure for Finitary Factors of i.i.d.
 
-**Preprint revision · December 2026**
+**Preprint archive · v2.0.0**
+
+The shared Two-Point Realizability repository hosts the maintained manuscript and Lean project. This repository archives individual releases for the paper's Zenodo record.
+
+[Maintained paper](https://github.com/foundanotusedname/two-point-realizability/tree/main/papers/hyperuniform-ffiid) · [Versioned source](https://github.com/foundanotusedname/two-point-realizability/tree/v2.0.0/papers/hyperuniform-ffiid) · [Zenodo versions](https://doi.org/10.5281/zenodo.25257389)
 
 [Read the PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [References](paper/refs.bib) · [Formal proofs](formalization/README.md)
 
@@ -30,12 +34,10 @@ On Linux or macOS use `python3 -X utf8 verify.py`. The command builds fresh copi
 
 To rebuild the PDF as well, put Tectonic on PATH and run `py -X utf8 verify.py --pdf`. Use `--paper-only --pdf` to rebuild just the paper. Tectonic includes BibTeX and needs a populated TeX bundle cache or network access on its first run. The supplied [bibliography style](paper/compact.bst) is local. With a cached bundle the paper can also be compiled in `paper/` by `tectonic -C --untrusted main.tex`. On Overleaf upload `main.tex`, `refs.bib` and `compact.bst` together and set XeLaTeX as the engine. For a local TeX distribution run XeLaTeX, BibTeX on `main`, then XeLaTeX twice.
 
-## Citation and licensing
+## Citation and license
 
-The citation file and tag below identify the prior v1.0.0 release. Cite the repository and the revision commit when referring to this draft.
+> foundanotusedname (2026). *Sharp Coding-Radius Exponents, Finite-Support Hyperuniformity, and ℓ¹-Closure for Finitary Factors of i.i.d.*. Preprint, version 2.0.0.
 
-> foundanotusedname (2026). *Sharp Coding-Radius Exponents, Finite-Support Hyperuniformity, and ℓ¹-Closure for Finitary Factors of i.i.d.*. Preprint and verification code, [version 1.0.0](https://github.com/foundanotusedname/paper1-hyperuniform-ffiid/releases/tag/v1.0.0).
+[Tagged paper archive](https://github.com/foundanotusedname/paper1-hyperuniform-ffiid/releases/tag/v2.0.0) · [Zenodo versions](https://doi.org/10.5281/zenodo.25257389) · [Citation metadata](CITATION.cff)
 
-[GitHub repository](https://github.com/foundanotusedname/paper1-hyperuniform-ffiid) · [Tagged release](https://github.com/foundanotusedname/paper1-hyperuniform-ffiid/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff)
-
-The code and documentation use the MIT license. The manuscript is available under CC BY 4.0. See [LICENSE](LICENSE).
+The manuscript uses CC BY 4.0, and the code uses MIT. [License](LICENSE)
